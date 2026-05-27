@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Assistance visa avec ERICK TRAVEL. Préparation de dossiers, vérification de documents et accompagnement jusqu'à l'obtention de votre visa.">
+  <title>Assistance Visa — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { 'night': '#081B33', 'red-et': '#E4232B', 'gold': '#F5C542', 'light-gray': '#F5F7FA' },
+        fontFamily: { 'poppins': ['Poppins','sans-serif'], 'montserrat': ['Montserrat','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+      <div class="hidden lg:flex items-center space-x-7">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="index.html#apropos" class="nav-link">À propos</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#visa" class="nav-link">Visa</a>
+        <a href="index.html#agences" class="nav-link">Agences</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+      <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)">
+        <i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden">
+    <div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a>
+      <a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a>
+      <a href="index.html#contact" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Contact</a>
+      <div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver</a></div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.92) 0%,rgba(8,27,51,0.75) 60%,rgba(8,27,51,0.88) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-passport mr-2"></i>Assistance Visa</span></div>
+    <div class="hero-anim-2">
+      <h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">
+        Obtenez votre visa avec<br><span class="gradient-text">un accompagnement professionnel.</span>
+      </h1>
+    </div>
+    <div class="hero-anim-3">
+      <p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">
+        ERICK TRAVEL vous aide à préparer, vérifier et suivre votre dossier visa avec sérieux et efficacité.
+      </p>
+    </div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-visa" class="btn-primary text-base px-8 py-4"><i class="fas fa-passport mr-2"></i>Demander une assistance visa</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20une%20assistance%20visa." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES DE VISAS -->
+<section class="py-24" style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="page-breadcrumb">Nos accompagnements</span>
+      <h2 class="font-montserrat font-black text-4xl text-white mt-3 mb-3">Types de Visas</h2>
+      <div class="divider-gold"></div>
+      <p class="text-white text-base max-w-2xl mx-auto mt-5 leading-relaxed" style="opacity:0.7">
+        Nous conseillons, préparons les dossiers, vérifions les documents et accompagnons nos clients jusqu'à la finalisation de leur demande.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="dark-card reveal reveal-delay-1">
+        <div class="visa-icon mb-3"><i class="fas fa-camera text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Tourisme</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Voyages, vacances et visites familiales à l'international.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-2">
+        <div class="visa-icon mb-3"><i class="fas fa-handshake text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Affaires</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Missions professionnelles, conférences et réunions d'entreprise.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-3">
+        <div class="visa-icon mb-3"><i class="fas fa-graduation-cap text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Études</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Universités, écoles, formations et stages à l'étranger.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-4">
+        <div class="visa-icon mb-3"><i class="fas fa-hard-hat text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Travail</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Contrats professionnels et permis de travail internationaux.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-1">
+        <div class="visa-icon mb-3"><i class="fas fa-exchange-alt text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Transit</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Escales et correspondances dans les aéroports internationaux.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-2">
+        <div class="visa-icon mb-3"><i class="fas fa-heartbeat text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Médical</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Soins, traitements spécialisés et hospitalisations à l'étranger.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-3">
+        <div class="visa-icon mb-3"><i class="fas fa-hands-helping text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Humanitaire</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Situations d'urgence et missions humanitaires internationales.</p>
+      </div>
+      <div class="dark-card reveal reveal-delay-4">
+        <div class="visa-icon mb-3"><i class="fas fa-home text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Immigration</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.62)">Installation durable à l'étranger et regroupement familial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Comment ça marche</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Notre processus d'accompagnement</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1">
+        <div class="timeline-number">1</div>
+        <div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Analyse du besoin</h4><p class="text-gray-500 text-xs leading-relaxed">Nous analysons votre situation, votre destination et votre type de voyage pour identifier le visa approprié.</p></div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-2">
+        <div class="timeline-number">2</div>
+        <div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Identification du visa adapté</h4><p class="text-gray-500 text-xs leading-relaxed">Nous déterminons le type de visa correspondant à votre projet de voyage et les exigences de l'ambassade.</p></div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-3">
+        <div class="timeline-number">3</div>
+        <div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Vérification des documents</h4><p class="text-gray-500 text-xs leading-relaxed">Nous vérifions tous vos documents, identifions les pièces manquantes et vous guidons pour les obtenir.</p></div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-4">
+        <div class="timeline-number">4</div>
+        <div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Préparation du dossier</h4><p class="text-gray-500 text-xs leading-relaxed">Nous organisons et préparons votre dossier complet selon les exigences de l'ambassade ou du consulat.</p></div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-5">
+        <div class="timeline-number">5</div>
+        <div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Suivi jusqu'à finalisation</h4><p class="text-gray-500 text-xs leading-relaxed">Nous accompagnons le dossier et assurons le suivi jusqu'à la décision finale de l'autorité compétente.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTS REQUIS -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">À préparer</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Documents généralement demandés</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-passport text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Passeport valide</h3><p class="text-gray-500 text-xs">Passeport avec une validité suffisante selon l'ambassade.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-image text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Photos d'identité</h3><p class="text-gray-500 text-xs">Photos récentes conformes aux standards biométriques.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-file-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Formulaire de demande</h3><p class="text-gray-500 text-xs">Formulaire officiel de l'ambassade dûment rempli.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-hotel text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Réservation hôtel</h3><p class="text-gray-500 text-xs">Confirmation d'hébergement pour la durée du séjour.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-ticket-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Billet d'avion</h3><p class="text-gray-500 text-xs">Billet ou réservation provisoire aller-retour.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-money-bill-wave text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Justificatif financier</h3><p class="text-gray-500 text-xs">Relevés bancaires prouvant les moyens financiers suffisants.</p></div>
+    </div>
+    <div class="bg-[#F5F7FA] rounded-2xl p-6 reveal" style="border-left:4px solid #F5C542">
+      <p class="text-gray-600 text-sm leading-relaxed">
+        <i class="fas fa-info-circle text-[#F5C542] mr-2"></i>
+        <strong>Note :</strong> Les documents peuvent varier selon le pays de destination, le type de visa et les exigences spécifiques de l'ambassade ou du consulat. ERICK TRAVEL vous informe précisément selon votre dossier.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS VISA -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Destinations populaires</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Visas par destination</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="destination-card reveal reveal-delay-1" style="aspect-ratio:3/2">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop&auto=format" alt="France" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content"><span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">France / Schengen</span><h3 class="font-montserrat font-black text-white text-xl my-1">Paris</h3><a href="#demande-visa" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander conseil</a></div>
+      </div>
+      <div class="destination-card reveal reveal-delay-2" style="aspect-ratio:3/2">
+        <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?w=600&h=400&fit=crop&auto=format" alt="Canada" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content"><span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Canada</span><h3 class="font-montserrat font-black text-white text-xl my-1">Montréal</h3><a href="#demande-visa" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander conseil</a></div>
+      </div>
+      <div class="destination-card reveal reveal-delay-3" style="aspect-ratio:3/2">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=400&fit=crop&auto=format" alt="Dubaï" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content"><span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Émirats Arabes Unis</span><h3 class="font-montserrat font-black text-white text-xl my-1">Dubaï</h3><a href="#demande-visa" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander conseil</a></div>
+      </div>
+      <div class="destination-card reveal reveal-delay-4" style="aspect-ratio:3/2">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&h=400&fit=crop&auto=format" alt="Turquie" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content"><span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Turquie</span><h3 class="font-montserrat font-black text-white text-xl my-1">Istanbul</h3><a href="#demande-visa" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander conseil</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI ERICK TRAVEL -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Nos avantages</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Pourquoi passer par ERICK TRAVEL ?</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="feature-item reveal reveal-delay-1"><div class="feature-icon-wrap"><i class="fas fa-clock text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Gain de temps</h4><p class="text-gray-500 text-xs">Nous gérons toute la paperasse à votre place.</p></div></div>
+      <div class="feature-item reveal reveal-delay-2"><div class="feature-icon-wrap"><i class="fas fa-check-double text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Vérification professionnelle</h4><p class="text-gray-500 text-xs">Vérification rigoureuse de chaque document du dossier.</p></div></div>
+      <div class="feature-item reveal reveal-delay-3"><div class="feature-icon-wrap"><i class="fas fa-shield-alt text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Réduction des erreurs</h4><p class="text-gray-500 text-xs">Un dossier bien préparé réduit les risques de refus.</p></div></div>
+      <div class="feature-item reveal reveal-delay-4"><div class="feature-icon-wrap"><i class="fas fa-comments text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Conseils personnalisés</h4><p class="text-gray-500 text-xs">Accompagnement adapté à votre situation personnelle.</p></div></div>
+      <div class="feature-item reveal reveal-delay-5"><div class="feature-icon-wrap"><i class="fas fa-folder-open text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Suivi du dossier</h4><p class="text-gray-500 text-xs">Nous suivons chaque étape jusqu'à la décision finale.</p></div></div>
+      <div class="feature-item reveal reveal-delay-1"><div class="feature-icon-wrap"><i class="fas fa-life-ring text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Assistance en cas de refus</h4><p class="text-gray-500 text-xs">Accompagnement et conseils si le visa est refusé.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE DEMANDE VISA -->
+<section id="demande-visa" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal">
+      <span class="page-breadcrumb">Formulaire d'assistance</span>
+      <h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez votre assistance visa</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Email</label><input type="email" class="form-input" placeholder="votre@email.com"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nationalité</label><input type="text" class="form-input" placeholder="Ex: Congolaise (RDC)"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Pays de destination</label><select class="form-input"><option value="">Choisir</option><option>France</option><option>Canada</option><option>USA</option><option>Turquie</option><option>Dubaï</option><option>Maroc</option><option>Afrique du Sud</option><option>Autre</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de visa souhaité</label><select class="form-input"><option value="">Choisir</option><option>Tourisme</option><option>Affaires</option><option>Études</option><option>Travail</option><option>Transit</option><option>Médical</option><option>Humanitaire</option><option>Immigration</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date prévue du voyage</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nombre de personnes</label><select class="form-input"><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message / précisions</label><textarea class="form-input resize-none" rows="4" placeholder="Précisez votre situation, vos questions ou besoins spécifiques..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande visa</button>
+        <p class="text-center text-gray-400 text-xs mt-3"><i class="fas fa-info-circle mr-1 text-[#F5C542]"></i>L'obtention du visa dépend de la décision finale de l'ambassade. ERICK TRAVEL conseille et accompagne uniquement.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Questions fréquentes</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Visa</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Quels documents sont nécessaires pour un visa ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Les documents varient selon le pays et le type de visa. Généralement : passeport, photos, formulaire, justificatifs financiers, réservation hôtel et billet. ERICK TRAVEL vous précise la liste complète selon votre dossier.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Combien de temps prend une demande de visa ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Les délais varient de quelques jours à plusieurs semaines selon le pays et l'ambassade. Il est conseillé de commencer les démarches au moins 4 à 8 semaines avant votre départ.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">ERICK TRAVEL garantit-il l'obtention du visa ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Non. L'obtention du visa dépend toujours de la décision finale de l'ambassade ou des autorités compétentes. ERICK TRAVEL accompagne, prépare et conseille le client, mais ne remplace pas l'autorité qui délivre le visa.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on voyager sans visa dans certains pays ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, certains pays n'exigent pas de visa pour les ressortissants congolais. ERICK TRAVEL vous informe sur les exigences d'entrée selon votre nationalité et votre destination.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">Que faire si mon dossier est incomplet ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Notre équipe identifie les pièces manquantes et vous guide pour les obtenir avant de soumettre le dossier. Nous ne déposons aucun dossier incomplet.</div></div></div>
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Puis-je demander un visa pour études ou travail ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. ERICK TRAVEL accompagne les demandes pour tous types de visas : tourisme, affaires, études, travail, transit, médical, humanitaire et immigration.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm leading-relaxed mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="https://www.youtube.com/@ErickTravelOfficial" target="_blank" class="social-btn"><i class="fab fa-youtube"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div>
+      <div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#apropos" class="footer-link">À propos</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#agences" class="footer-link">Agences</a><a href="index.html#contact" class="footer-link">Contact</a></div>
+      <div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="sejours-organises.html" class="footer-link">Séjours organisés</a><a href="voyages-affaires.html" class="footer-link">Voyages d'affaires</a><a href="assurance-voyage.html" class="footer-link">Assurance voyage</a></div>
+      <div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div>
+    </div>
+    <hr class="footer-divider mb-7">
+    <div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/243895489705?text=Bonjour%20ERICK%20TRAVEL%2C%20je%20souhaite%20une%20assistance%20visa." target="_blank" class="whatsapp-fab" title="Assistance visa WhatsApp"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

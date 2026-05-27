@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voyages d'affaires avec ERICK TRAVEL. Organisation complète de vos déplacements professionnels : billets, hôtels, visas, transferts et assistance.">
+  <title>Voyages d'Affaires — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.87) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-briefcase mr-2"></i>Voyages d'Affaires</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Voyagez pour vos affaires<br><span class="gradient-text">avec efficacité et sérénité.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL organise vos déplacements professionnels : billets, hôtels, visas, transferts, planning et assistance complète.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-affaires" class="btn-primary text-base px-8 py-4"><i class="fas fa-briefcase mr-2"></i>Organiser un voyage d'affaires</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20organiser%20un%20voyage%20d%27affaires." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES BUSINESS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Services professionnels</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Services Business Inclus</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-plane text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Billets d'avion</h3><p class="text-gray-500 text-xs">Réservation classe économique ou business.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-hotel text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Hôtels business</h3><p class="text-gray-500 text-xs">Hébergements bien situés pour missions.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-passport text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Visa d'affaires</h3><p class="text-gray-500 text-xs">Préparation dossier visa business.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-shuttle-van text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Transfert aéroport</h3><p class="text-gray-500 text-xs">Prise en charge professionnelle.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-shield-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Assurance voyage</h3><p class="text-gray-500 text-xs">Protection complète en déplacement.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-calendar-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Planning organisé</h3><p class="text-gray-500 text-xs">Organisation du programme de mission.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-edit text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Modification billet</h3><p class="text-gray-500 text-xs">Gestion des changements de programme.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-users text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Délégations</h3><p class="text-gray-500 text-xs">Accompagnement de groupes professionnels.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-life-ring text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Support urgences</h3><p class="text-gray-500 text-xs">Assistance rapide en cas d'imprévu.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-file-contract text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Docs professionnels</h3><p class="text-gray-500 text-xs">Conseils sur les documents de mission.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES DE CLIENTS -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Qui nous accompagnons</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Nos Clients Business</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="icon-card reveal reveal-delay-1 text-center"><div class="icon-card-icon mx-auto"><i class="fas fa-user-tie text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Entrepreneurs</h3><p class="text-gray-500 text-xs">Prospection et réunions d'affaires.</p></div>
+      <div class="icon-card reveal reveal-delay-2 text-center"><div class="icon-card-icon mx-auto"><i class="fas fa-building text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Entreprises</h3><p class="text-gray-500 text-xs">Missions et déplacements d'équipes.</p></div>
+      <div class="icon-card reveal reveal-delay-3 text-center"><div class="icon-card-icon mx-auto"><i class="fas fa-globe text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Délégations</h3><p class="text-gray-500 text-xs">Groupes officiels et institutions.</p></div>
+      <div class="icon-card reveal reveal-delay-4 text-center"><div class="icon-card-icon mx-auto"><i class="fas fa-microphone text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Conférenciers</h3><p class="text-gray-500 text-xs">Salons, séminaires et événements.</p></div>
+      <div class="icon-card reveal reveal-delay-5 text-center"><div class="icon-card-icon mx-auto"><i class="fas fa-graduation-cap text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Étudiants en mission</h3><p class="text-gray-500 text-xs">Formations et stages professionnels.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos offres</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Packages Voyage d'Affaires</h2><div class="divider-gold"></div></div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="pack-card reveal reveal-delay-1"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Essentiel</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Business Essentiel</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Billet d'avion</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Hôtel simple / business</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Assistance de base</li></ul><a href="#demande-affaires" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card pack-featured reveal reveal-delay-2"><p class="text-xs font-semibold uppercase tracking-wide mb-3" style="color:#F5C542">Recommandé</p><h3 class="font-montserrat font-black text-white text-xl mb-2">Pack Business Confort</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Billet + hôtel + visa</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Transfert aéroport</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Assistance modification</li></ul><a href="#demande-affaires" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card reveal reveal-delay-3"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">VIP</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Business VIP</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Classe business ou premium</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Hôtel haut standing</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Transfert privé + VIP</li></ul><a href="#demande-affaires" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="demande-affaires" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Formulaire professionnel</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez un voyage d'affaires</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Entreprise / Organisation</label><input type="text" class="form-input" placeholder="Nom de l'entreprise"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Email professionnel</label><input type="email" class="form-input" placeholder="email@entreprise.com"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Ville de départ</label><select class="form-input"><option>Kinshasa</option><option>Brazzaville</option><option>Autre</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Destination</label><select class="form-input"><option value="">Choisir</option><option>Dubaï</option><option>Paris</option><option>Istanbul</option><option>Casablanca</option><option>Nairobi</option><option>Addis-Abeba</option><option>Autre</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de départ</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de retour</label><input type="date" class="form-input"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Motif du déplacement</label><select class="form-input"><option>Mission professionnelle</option><option>Conférence</option><option>Réunion</option><option>Formation / Séminaire</option><option>Prospection commerciale</option><option>Signature de contrat</option><option>Salon professionnel</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Classe préférée</label><select class="form-input"><option>Économique</option><option>Business</option><option>Première classe</option></select></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message / précisions</label><textarea class="form-input resize-none" rows="4" placeholder="Nombre de voyageurs, besoins spéciaux, documents nécessaires..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande professionnelle</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Notre méthode</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Processus d'organisation</h2><div class="divider-gold"></div></div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1"><div class="timeline-number">1</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Analyse du besoin professionnel</h4><p class="text-gray-500 text-xs leading-relaxed">Nous analysons votre mission, vos dates, le nombre de voyageurs et les exigences spécifiques.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-2"><div class="timeline-number">2</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Proposition de l'itinéraire</h4><p class="text-gray-500 text-xs leading-relaxed">Nous proposons le meilleur itinéraire avec les options de vol, hôtel et transfert.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-3"><div class="timeline-number">3</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Réservation des services</h4><p class="text-gray-500 text-xs leading-relaxed">Après validation, nous réservons billet, hôtel, transfert et organisons le visa si nécessaire.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-4"><div class="timeline-number">4</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Préparation des documents</h4><p class="text-gray-500 text-xs leading-relaxed">Préparation de tous les documents de voyage : billet, visa, réservations, assurance.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-5"><div class="timeline-number">5</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Assistance jusqu'au retour</h4><p class="text-gray-500 text-xs leading-relaxed">Notre équipe reste disponible pendant toute la durée de la mission en cas d'imprévu.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Voyages d'Affaires</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">ERICK TRAVEL peut-il organiser le déplacement d'une équipe ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. Nous gérons les déplacements d'équipes complètes avec coordination de tous les billets, hôtels et transferts pour un groupe de professionnels.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Le visa d'affaires est-il inclus dans le service ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">L'assistance visa est disponible en option ou incluse dans certains packages. Nous préparons le dossier de visa d'affaires avec les documents appropriés pour votre mission.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">Peut-on modifier le billet en cas de changement de programme ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, les voyages d'affaires nécessitent souvent de la flexibilité. Nous recommandons des billets modifiables pour faciliter les ajustements de programme.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Proposez-vous des packs pour entreprises ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous proposons 3 packs Business : Essentiel, Confort et VIP, adaptés à différents budgets et exigences professionnelles. Des tarifs négociés peuvent être obtenus selon le volume.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">Peut-on organiser un voyage urgent ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous gérons les demandes urgentes. Contactez-nous immédiatement sur WhatsApp et nous ferons tout notre possible pour organiser votre déplacement dans les meilleurs délais.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="sejours-organises.html" class="footer-link">Séjours organisés</a><a href="voyages-affaires.html" class="footer-link">Voyages d'affaires</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20organiser%20un%20voyage%20d%27affaires." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

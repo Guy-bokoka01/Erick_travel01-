@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ERICK TRAVEL — Agence de voyage à Kinshasa. Billets d'avion, assistance visa, hôtels, séjours et accompagnement complet pour vos voyages internationaux.">
+  <meta name="keywords" content="agence voyage Kinshasa, billet avion Congo, visa Congo, ERICK TRAVEL, voyage RDC">
+  <meta property="og:title" content="ERICK TRAVEL — Votre Agence de Voyage Premium">
+  <meta property="og:description" content="Billets d'avion, assistance visa, séjours et hôtels. L'agence de voyage de confiance à Kinshasa.">
+  <title>ERICK TRAVEL — Votre Agence de Voyage Premium</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'night':      '#081B33',
+            'red-et':     '#E4232B',
+            'gold':       '#F5C542',
+            'light-gray': '#F5F7FA',
+          },
+          fontFamily: {
+            'poppins':    ['Poppins', 'sans-serif'],
+            'montserrat': ['Montserrat', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="font-poppins text-night bg-white">
+
+<!-- ============================================================
+     NAVBAR — Navigation fixe et responsive
+============================================================ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- Logo -->
+      <a href="#accueil" class="flex-shrink-0 flex items-center">
+        <img src="images/affiches/logo.png" alt="ERICK TRAVEL"
+             class="h-14 w-auto object-contain"
+             style="max-width:180px">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden lg:flex items-center space-x-7">
+        <a href="#accueil"     class="nav-link">Accueil</a>
+        <a href="#apropos"     class="nav-link">À propos</a>
+        <a href="#services"    class="nav-link">Services</a>
+        <a href="#visa"        class="nav-link">Visa</a>
+        <a href="#agences"     class="nav-link">Agences</a>
+        <a href="#contact"     class="nav-link">Contact</a>
+      </div>
+
+      <!-- CTA Bouton -->
+      <div class="hidden lg:block">
+        <a href="#contact" class="btn-primary text-sm">
+          <i class="fas fa-paper-plane mr-2"></i>Réserver maintenant
+        </a>
+      </div>
+
+      <!-- Bouton hamburger mobile -->
+      <button id="mobile-menu-btn"
+              class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white"
+              style="background:rgba(255,255,255,0.12)"
+              aria-label="Menu">
+        <i id="menu-icon-open"  class="fas fa-bars  text-lg"></i>
+        <i id="menu-icon-close" class="fas fa-times text-lg hidden"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden lg:hidden">
+    <div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1">
+      <a href="#accueil"     class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Accueil</a>
+      <a href="#apropos"     class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">À propos</a>
+      <a href="#services"    class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Services</a>
+      <a href="#visa"        class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Visa</a>
+      <a href="#destinations"class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Destinations</a>
+      <a href="#agences"     class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Agences</a>
+      <a href="#contact"     class="block px-4 py-3 rounded-lg text-white text-sm font-poppins transition hover:bg-white hover:bg-opacity-10">Contact</a>
+      <div class="pt-2">
+        <a href="#contact" class="btn-primary w-full justify-center text-sm">
+          <i class="fas fa-paper-plane mr-2"></i>Réserver maintenant
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============================================================
+     HERO SECTION — Section d'accueil immersive
+============================================================ -->
+<section id="accueil" class="relative min-h-screen flex items-center justify-center overflow-hidden"
+         style="background-image:url('images/pub/couvecture1.jpg');background-size:cover;background-position:center;background-attachment:fixed">
+
+  <!-- Overlay bleu nuit gradient -->
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.88) 0%,rgba(8,27,51,0.70) 60%,rgba(8,27,51,0.82) 100%)"></div>
+
+  <!-- Éléments décoratifs -->
+  <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full opacity-5" style="background:radial-gradient(circle,#F5C542,transparent)"></div>
+  <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full opacity-5" style="background:radial-gradient(circle,#E4232B,transparent)"></div>
+
+  <!-- Contenu principal -->
+  <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center py-28">
+
+    <!-- Badge -->
+    <div class="hero-anim-1">
+      <span class="inline-block px-5 py-2 rounded-full text-sm font-semibold uppercase tracking-widest mb-6"
+            style="background:rgba(245,197,66,0.15);color:#F5C542;border:1px solid rgba(245,197,66,0.3)">
+        <i class="fas fa-globe-africa mr-2"></i>Agence de Voyage Premium — RDC &amp; Congo-Brazzaville
+      </span>
+    </div>
+
+    <!-- Titre principal -->
+    <div class="hero-anim-2">
+      <h1 class="font-montserrat font-black text-white leading-tight mb-6"
+          style="font-size:clamp(2.2rem,5.5vw,4.2rem);line-height:1.15">
+        Voyagez avec confiance,<br>
+        <span class="gradient-text">explorez le monde</span><br>
+        avec ERICK TRAVEL
+      </h1>
+    </div>
+
+    <!-- Sous-titre -->
+    <div class="hero-anim-3">
+      <p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed"
+         style="opacity:0.82">
+        Billets d'avion, assistance visa, séjours, hôtels et accompagnement complet pour vos voyages à travers le monde.
+      </p>
+    </div>
+
+    <!-- Boutons CTA -->
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="#contact" class="btn-primary text-base px-8 py-4">
+        <i class="fas fa-paper-plane mr-2"></i>Réserver maintenant
+      </a>
+      <a href="#services" class="btn-outline text-base px-8 py-4">
+        <i class="fas fa-compass mr-2"></i>Découvrir nos services
+      </a>
+    </div>
+
+    <!-- Indicateur scroll -->
+    <div class="mt-16 flex flex-col items-center gap-2">
+      <span class="text-white text-xs uppercase tracking-widest" style="opacity:0.4">Défiler</span>
+      <div class="hero-scroll-indicator" style="color:rgba(255,255,255,0.4)">
+        <i class="fas fa-chevron-down text-lg"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ABOUT SECTION — À propos d'ERICK TRAVEL
+============================================================ -->
+<section id="apropos" class="py-24 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+
+      <!-- Image du propriétaire -->
+      <div class="reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-accent"></div>
+          <img src="images/propietaie/487797797_1162847159185467_7379779652942270295_n.jpg"
+               alt="Erick Mwamba — Fondateur ERICK TRAVEL"
+               class="rounded-2xl w-full shadow-2xl"
+               style="max-height:560px;object-fit:cover;object-position:top">
+          <!-- Badge certifié -->
+          <div class="about-badge">
+            <p class="font-montserrat font-bold text-sm leading-tight">Agréé &amp; Certifié</p>
+            <p style="font-size:0.72rem;opacity:0.82">Id. 01-93-N02747C</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Texte -->
+      <div class="reveal reveal-delay-2">
+        <span class="section-badge">À propos de nous</span>
+        <h2 class="font-montserrat font-black text-[#081B33] mt-2 mb-5 leading-tight"
+            style="font-size:clamp(2rem,4vw,3rem)">
+          Votre partenaire de<br><span class="gradient-text">voyage de confiance</span>
+        </h2>
+        <div class="divider-gold left mb-7"></div>
+
+        <p class="text-gray-600 leading-relaxed text-base mb-5">
+          <strong class="text-[#081B33]">ERICK TRAVEL</strong> est une agence spécialisée dans l'organisation, la planification et l'accompagnement des voyages. Nous aidons nos clients à préparer leurs déplacements avec sérieux, rapidité et professionnalisme.
+        </p>
+        <p class="text-gray-600 leading-relaxed text-base mb-8">
+          Dirigée par <strong class="text-[#081B33]">Erick Mwamba</strong>, notre agence est active au <strong>Congo Kinshasa</strong> et au <strong>Congo Brazzaville</strong>. Nous accompagnons chaque client, du premier contact jusqu'à son retour, avec un service personnalisé et attentionné.
+        </p>
+
+        <!-- Badges légaux -->
+        <div class="flex flex-wrap gap-3 mb-8">
+          <span class="inline-flex items-center gap-2 px-4 py-2 bg-[#F5F7FA] rounded-full text-sm font-medium text-[#081B33] border border-gray-200">
+            <i class="fas fa-certificate text-[#F5C542]"></i>Id. 01-93-N02747C
+          </span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 bg-[#F5F7FA] rounded-full text-sm font-medium text-[#081B33] border border-gray-200">
+            <i class="fas fa-building text-[#F5C542]"></i>RCCM 15-A-29335
+          </span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 bg-[#F5F7FA] rounded-full text-sm font-medium text-[#081B33] border border-gray-200">
+            <i class="fas fa-map-marker-alt text-[#E4232B]"></i>RDC &amp; Congo-Brazzaville
+          </span>
+        </div>
+
+        <a href="#contact" class="btn-primary inline-flex text-sm">
+          <i class="fas fa-phone mr-2"></i>Nous contacter
+        </a>
+      </div>
+    </div>
+
+    <!-- Galerie affiches publicitaires -->
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="affiche-card reveal reveal-delay-1">
+        <img src="images/affiches/468102221_599600969263923_7992265435993384474_n.jpg" alt="Offre ERICK TRAVEL">
+      </div>
+      <div class="affiche-card reveal reveal-delay-2">
+        <img src="images/affiches/473518829_1105143701622480_7839066152791601891_n.jpg" alt="Offre ERICK TRAVEL">
+      </div>
+      <div class="affiche-card reveal reveal-delay-3">
+        <img src="images/affiches/493351425_1187491700054346_1127464829302899631_n.jpg" alt="Offre ERICK TRAVEL">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SERVICES SECTION — 10 services
+============================================================ -->
+<section id="services" class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge">Ce que nous offrons</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-[#081B33] mt-3 mb-3">Nos Services</h2>
+      <div class="divider-gold"></div>
+      <p class="text-gray-500 text-base max-w-xl mx-auto mt-5 leading-relaxed">
+        Une gamme complète de services pour rendre chaque voyage unique, serein et mémorable.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+
+      <a href="billets-avion.html" class="service-card reveal reveal-delay-1">
+        <div class="service-icon"><i class="fas fa-plane text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Billets d'avion</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Recherche, comparaison et émission aux meilleurs tarifs.</p>
+      </a>
+
+      <a href="assistance-visa.html" class="service-card reveal reveal-delay-2">
+        <div class="service-icon"><i class="fas fa-passport text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Assistance Visa</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Préparation de dossiers et suivi pour tous types de visas.</p>
+      </a>
+
+      <a href="reservation-hotels.html" class="service-card reveal reveal-delay-3">
+        <div class="service-icon"><i class="fas fa-hotel text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Réservation Hôtels</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Sélection des meilleurs établissements selon votre budget.</p>
+      </a>
+
+      <a href="sejours-organises.html" class="service-card reveal reveal-delay-4">
+        <div class="service-icon"><i class="fas fa-umbrella-beach text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Séjours Organisés</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Packages complets : vol + hôtel + activités + circuits.</p>
+      </a>
+
+      <a href="voyages-affaires.html" class="service-card reveal reveal-delay-5">
+        <div class="service-icon"><i class="fas fa-briefcase text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Voyages d'Affaires</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Organisation optimale pour vos déplacements professionnels.</p>
+      </a>
+
+      <a href="voyages-groupe.html" class="service-card reveal reveal-delay-1">
+        <div class="service-icon"><i class="fas fa-users text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Voyages de Groupe</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Coordination et logistique pour groupes familiaux ou corporate.</p>
+      </a>
+
+      <a href="assurance-voyage.html" class="service-card reveal reveal-delay-2">
+        <div class="service-icon"><i class="fas fa-shield-alt text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Assurance Voyage</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Protection complète pour voyager l'esprit tranquille.</p>
+      </a>
+
+      <a href="location-voiture.html" class="service-card reveal reveal-delay-3">
+        <div class="service-icon"><i class="fas fa-car text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Location Voiture</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Véhicules disponibles à destination pour votre mobilité.</p>
+      </a>
+
+      <a href="transfert-aeroport.html" class="service-card reveal reveal-delay-4">
+        <div class="service-icon"><i class="fas fa-shuttle-van text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Transfert Aéroport</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Prise en charge aéroport-hôtel et retour sans stress.</p>
+      </a>
+
+      <a href="assistance-apres-vente.html" class="service-card reveal reveal-delay-5">
+        <div class="service-icon"><i class="fas fa-headset text-2xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Assistance Après-Vente</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Gestion des imprévus, réclamations et urgences en voyage.</p>
+      </a>
+
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <a href="#contact" class="btn-primary inline-flex">
+        <i class="fas fa-paper-plane mr-2"></i>Demander un service
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     VISA SECTION — Assistance Visa
+============================================================ -->
+<section id="visa" class="py-24 relative overflow-hidden" style="background:#081B33">
+
+  <!-- Éléments décoratifs -->
+  <div class="absolute top-0 right-0 w-80 h-80 rounded-full opacity-5" style="background:#F5C542;transform:translate(40%,-40%)"></div>
+  <div class="absolute bottom-0 left-0 w-64 h-64 rounded-full opacity-5" style="background:#E4232B;transform:translate(-40%,40%)"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge" style="background:rgba(245,197,66,0.12);color:#F5C542">Assistance Administrative</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-white mt-3 mb-3">Assistance Visa</h2>
+      <div class="divider-gold"></div>
+      <p class="text-white text-base max-w-3xl mx-auto mt-5 leading-relaxed" style="opacity:0.72">
+        Nous conseillons, préparons les dossiers, vérifions les documents et accompagnons nos clients jusqu'à la finalisation de leur demande.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+      <div class="visa-card reveal reveal-delay-1">
+        <div class="visa-icon"><i class="fas fa-camera text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Tourisme</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Voyages, vacances et visites familiales.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-2">
+        <div class="visa-icon"><i class="fas fa-handshake text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Affaires</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Missions professionnelles, conférences et réunions.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-3">
+        <div class="visa-icon"><i class="fas fa-graduation-cap text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Études</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Universités, écoles et formations à l'étranger.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-4">
+        <div class="visa-icon"><i class="fas fa-hard-hat text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Travail</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Contrats professionnels et permis de travail.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-1">
+        <div class="visa-icon"><i class="fas fa-exchange-alt text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Transit</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Escales et correspondances internationales.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-2">
+        <div class="visa-icon"><i class="fas fa-heartbeat text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Médical</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Soins, traitements spécialisés et hospitalisations.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-3">
+        <div class="visa-icon"><i class="fas fa-hands-helping text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Humanitaire</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Situations d'urgence et missions humanitaires.</p>
+      </div>
+
+      <div class="visa-card reveal reveal-delay-4">
+        <div class="visa-icon"><i class="fas fa-home text-xl" style="color:#F5C542"></i></div>
+        <h3 class="font-montserrat font-bold text-white text-sm mb-2">Visa Immigration</h3>
+        <p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.6)">Installation durable et regroupement familial.</p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <a href="#contact" class="btn-primary inline-flex">
+        <i class="fas fa-passport mr-2"></i>Demander une assistance visa
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     POURQUOI SECTION — Avantages + Statistiques
+============================================================ -->
+<section id="pourquoi" class="py-24 bg-[#F5F7FA] relative overflow-hidden">
+
+  <!-- Décoration background -->
+  <div class="absolute top-0 right-0 w-96 h-96 rounded-full opacity-30" style="background:radial-gradient(circle,rgba(228,35,43,0.05),transparent 70%);transform:translate(25%,-25%)"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge">Notre différence</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-[#081B33] mt-3 mb-3">
+        Pourquoi choisir<br><span class="gradient-text">ERICK TRAVEL ?</span>
+      </h2>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-14 items-start">
+
+      <!-- Liste des avantages -->
+      <div class="space-y-4">
+        <div class="feature-item reveal reveal-delay-1">
+          <div class="feature-icon-wrap"><i class="fas fa-clock text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Gain de temps</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">Nous gérons tout à votre place : billets, hôtels, visas, assurances.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-2">
+          <div class="feature-icon-wrap"><i class="fas fa-user-tie text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Accompagnement professionnel</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">Une équipe expérimentée à votre service du début à la fin.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-3">
+          <div class="feature-icon-wrap"><i class="fas fa-comments text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Conseils personnalisés</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">Recommandations adaptées à votre budget, vos dates et vos envies.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-4">
+          <div class="feature-icon-wrap"><i class="fas fa-life-ring text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Assistance en cas d'imprévu</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">Vol annulé, bagages perdus, urgences — nous intervenons rapidement.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-5">
+          <div class="feature-icon-wrap"><i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Présence dans plusieurs communes</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">6 agences à Kinshasa pour vous servir au plus près de chez vous.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal reveal-delay-1">
+          <div class="feature-icon-wrap"><i class="fas fa-folder-open text-xl text-[#E4232B]"></i></div>
+          <div>
+            <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Suivi sérieux des dossiers</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">Chaque dossier est traité avec rigueur et transparence jusqu'à son aboutissement.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistiques -->
+      <div class="grid grid-cols-2 gap-5 reveal reveal-delay-2">
+
+        <div class="stat-card bg-white rounded-2xl shadow-md border border-gray-100">
+          <div class="stat-number">
+            <span class="stat-count" data-target="6" data-suffix="+">0+</span>
+          </div>
+          <p class="font-montserrat font-semibold text-[#081B33] mt-2 text-sm">Agences</p>
+          <p class="text-gray-400 text-xs mt-1">à Kinshasa</p>
+        </div>
+
+        <div class="stat-card bg-white rounded-2xl shadow-md border border-gray-100">
+          <div class="stat-number">
+            <span class="stat-count" data-target="1000" data-suffix="+">0+</span>
+          </div>
+          <p class="font-montserrat font-semibold text-[#081B33] mt-2 text-sm">Visas traités</p>
+          <p class="text-gray-400 text-xs mt-1">avec succès</p>
+        </div>
+
+        <div class="stat-card bg-white rounded-2xl shadow-md border border-gray-100">
+          <div class="stat-number">
+            <span class="stat-count" data-target="5000" data-suffix="+">0+</span>
+          </div>
+          <p class="font-montserrat font-semibold text-[#081B33] mt-2 text-sm">Voyageurs</p>
+          <p class="text-gray-400 text-xs mt-1">accompagnés</p>
+        </div>
+
+        <div class="stat-card bg-white rounded-2xl shadow-md border border-gray-100">
+          <div class="stat-number">
+            <span class="stat-count" data-target="24" data-suffix="/7">0/7</span>
+          </div>
+          <p class="font-montserrat font-semibold text-[#081B33] mt-2 text-sm">Service client</p>
+          <p class="text-gray-400 text-xs mt-1">disponible</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     DESTINATIONS — 6 destinations populaires
+============================================================ -->
+<section id="destinations" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge">Explorez le monde</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-[#081B33] mt-3 mb-3">Destinations Populaires</h2>
+      <div class="divider-gold"></div>
+      <p class="text-gray-500 text-base max-w-xl mx-auto mt-5 leading-relaxed">
+        Découvrez nos destinations les plus prisées et laissez-nous organiser votre voyage de rêve.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+      <!-- Dubaï -->
+      <div class="destination-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=450&fit=crop&auto=format" alt="Dubaï" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Émirats Arabes Unis</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Dubaï</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">La ville du futur, entre luxe, désert et modernité.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+      <!-- Turquie -->
+      <div class="destination-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&h=450&fit=crop&auto=format" alt="Istanbul" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Turquie</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Istanbul</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">Culture, histoire et gastronomie au carrefour des continents.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+      <!-- Paris -->
+      <div class="destination-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=450&fit=crop&auto=format" alt="Paris" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">France</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Paris</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">La Ville Lumière, romantique, culturelle et inoubliable.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+      <!-- Maroc -->
+      <div class="destination-card reveal reveal-delay-4">
+        <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=600&h=450&fit=crop&auto=format" alt="Marrakech" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Maroc</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Marrakech</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">Couleurs, saveurs et architecture orientale authentique.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+      <!-- Afrique du Sud -->
+      <div class="destination-card reveal reveal-delay-5">
+        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=600&h=450&fit=crop&auto=format" alt="Cape Town" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Afrique du Sud</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Cape Town</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">Nature sauvage, océan et diversité culturelle.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+      <!-- Canada -->
+      <div class="destination-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?w=600&h=450&fit=crop&auto=format" alt="Montréal" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <div class="flex items-center gap-2 mb-1">
+            <i class="fas fa-map-marker-alt text-xs" style="color:#F5C542"></i>
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Canada</span>
+          </div>
+          <h3 class="font-montserrat font-black text-white text-2xl mb-1">Montréal</h3>
+          <p class="text-white text-xs mb-0 leading-relaxed" style="opacity:0.8">Ville cosmopolite francophone entre modernité et nature.</p>
+          <a href="#contact" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex">Demander un devis</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     NOS AGENCES — 6 adresses à Kinshasa
+============================================================ -->
+<section id="agences" class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge">Nos implantations</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-[#081B33] mt-3 mb-3">Nos Agences</h2>
+      <div class="divider-gold"></div>
+      <p class="text-gray-500 text-base max-w-xl mx-auto mt-5 leading-relaxed">
+        Présents dans plusieurs communes de Kinshasa pour mieux vous servir au quotidien.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="agency-card reveal reveal-delay-1">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Cyber Erick Limete</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Av. 11e Rue n° 119, Q. Industriel — Commune de Limete</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>Après INPP, en face de SERVE AIR
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="agency-card reveal reveal-delay-2">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Cyber Erick Matonge</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Av. Victoire n° A20 — Commune de Kalamu</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>Maison Olga Kabelo
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="agency-card reveal reveal-delay-3">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Erick Travel Kitambo Magasin</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Av. Kasavubu n°3, Q. Joli Parc — C. Ngaliema</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>Rond-point Kitambo Magasin
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="agency-card reveal reveal-delay-4">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Erick Travel Masina</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Commune de Masina</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>En face de l'entrée Kimbuta
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="agency-card reveal reveal-delay-5">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Erick Travel Nsele</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Commune de Nsele</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>Référence : Arrêt CCT
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="agency-card reveal reveal-delay-1">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style="background:rgba(228,35,43,0.08)">
+            <i class="fas fa-map-marker-alt text-xl text-[#E4232B]"></i>
+          </div>
+          <div>
+            <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Erick Travel Ngaliema UPN</h3>
+            <p class="text-gray-600 text-xs mb-2 leading-relaxed">Avenue Marine — Commune de Ngaliema</p>
+            <p class="text-xs font-semibold" style="color:#F5C542">
+              <i class="fas fa-info-circle mr-1"></i>Référence : Élie la borne
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bandeau WhatsApp -->
+    <div class="mt-12 rounded-2xl p-8 text-center reveal" style="background:#081B33">
+      <p class="text-white text-base mb-4 font-poppins" style="opacity:0.85">
+        <i class="fas fa-map-marker-alt mr-2 text-[#F5C542]"></i>
+        Besoin de localiser l'agence la plus proche ? Contactez-nous sur WhatsApp
+      </p>
+      <a href="https://wa.me/243895489705" target="_blank" rel="noopener"
+         class="btn-primary inline-flex text-sm" style="gap:0.5rem">
+        <i class="fab fa-whatsapp text-lg"></i>+243 895 489 705
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     TIKTOK TÉMOIGNAGES — 10 vidéos clients
+============================================================ -->
+<section id="temoignages" class="py-24" style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge" style="background:rgba(245,197,66,0.12);color:#F5C542">
+        <i class="fab fa-tiktok mr-2"></i>Leurs voyages, leurs expériences
+      </span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-white mt-3 mb-3">Témoignages de nos voyageurs</h2>
+      <div class="divider-gold"></div>
+      <p class="text-white text-base max-w-2xl mx-auto mt-5 leading-relaxed" style="opacity:0.68">
+        Découvrez les expériences de nos clients qui ont voyagé avec ERICK TRAVEL.
+      </p>
+    </div>
+
+    <!-- Grille générée par JavaScript (main.js) -->
+    <div id="tiktok-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+    <!-- Bouton TikTok -->
+    <div class="text-center mt-12 reveal">
+      <a href="https://www.tiktok.com/@erickmwamba01" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-3 font-semibold px-8 py-4 rounded-full transition-all duration-300 text-sm"
+         style="background:rgba(255,255,255,0.06);color:white;border:1px solid rgba(255,255,255,0.15)"
+         onmouseover="this.style.background='#F5C542';this.style.color='#081B33';this.style.borderColor='#F5C542'"
+         onmouseout="this.style.background='rgba(255,255,255,0.06)';this.style.color='white';this.style.borderColor='rgba(255,255,255,0.15)'">
+        <i class="fab fa-tiktok text-xl"></i>
+        Voir plus sur TikTok — @erickmwamba01
+        <i class="fas fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTACT SECTION — Formulaire + Informations
+============================================================ -->
+<section id="contact" class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="section-badge">Parlons de votre voyage</span>
+      <h2 class="font-montserrat font-black text-4xl md:text-5xl text-[#081B33] mt-3 mb-3">Contactez-nous</h2>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-14 items-start">
+
+      <!-- Informations de contact -->
+      <div class="reveal">
+        <h3 class="font-montserrat font-bold text-2xl text-[#081B33] mb-3">Nous sommes à votre disposition</h3>
+        <p class="text-gray-500 leading-relaxed text-sm mb-8">
+          Notre équipe répond rapidement à toutes vos questions pour vous aider à planifier votre prochain voyage.
+        </p>
+
+        <div class="space-y-4">
+
+          <div class="contact-info-item">
+            <div class="contact-icon-wrap" style="background:rgba(228,35,43,0.08)">
+              <i class="fas fa-envelope text-lg text-[#E4232B]"></i>
+            </div>
+            <div>
+              <p class="text-gray-400 text-xs uppercase tracking-wide mb-0.5">Email</p>
+              <a href="mailto:mwambatusengu@gmail.com"
+                 class="text-[#081B33] font-semibold text-sm hover:text-[#E4232B] transition">
+                mwambatusengu@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-wrap" style="background:rgba(37,211,102,0.1)">
+              <i class="fab fa-whatsapp text-xl" style="color:#25D366"></i>
+            </div>
+            <div>
+              <p class="text-gray-400 text-xs uppercase tracking-wide mb-0.5">Téléphone / WhatsApp</p>
+              <a href="https://wa.me/243895489705" target="_blank" rel="noopener"
+                 class="text-[#081B33] font-semibold text-sm hover:text-[#E4232B] transition">
+                +243 895 489 705
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-wrap" style="background:rgba(0,0,0,0.05)">
+              <i class="fab fa-tiktok text-lg text-black"></i>
+            </div>
+            <div>
+              <p class="text-gray-400 text-xs uppercase tracking-wide mb-0.5">TikTok</p>
+              <a href="https://www.tiktok.com/@erickmwamba01" target="_blank" rel="noopener"
+                 class="text-[#081B33] font-semibold text-sm hover:text-[#E4232B] transition">
+                @erickmwamba01
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon-wrap" style="background:rgba(255,0,0,0.08)">
+              <i class="fab fa-youtube text-xl" style="color:#FF0000"></i>
+            </div>
+            <div>
+              <p class="text-gray-400 text-xs uppercase tracking-wide mb-0.5">YouTube</p>
+              <a href="https://www.youtube.com/@ErickTravelOfficial" target="_blank" rel="noopener"
+                 class="text-[#081B33] font-semibold text-sm hover:text-[#E4232B] transition">
+                Erick Travel Official
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Photo propriétaire -->
+        <div class="mt-8 flex items-center gap-4 p-5 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <img src="images/propietaie/490703116_1177373251066191_3574454773918633390_n.jpg"
+               alt="Erick Mwamba"
+               class="w-16 h-16 rounded-full object-cover object-top flex-shrink-0"
+               style="border:3px solid #F5C542">
+          <div>
+            <p class="font-montserrat font-bold text-[#081B33] text-sm">Erick Mwamba</p>
+            <p class="text-gray-500 text-xs">Fondateur &amp; Directeur — ERICK TRAVEL</p>
+            <div class="flex gap-2 mt-2">
+              <span class="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-[#F5F7FA] text-gray-600 border border-gray-200">
+                <i class="fas fa-star text-[#F5C542]" style="font-size:9px"></i>Premium
+              </span>
+              <span class="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-[#F5F7FA] text-gray-600 border border-gray-200">
+                <i class="fas fa-check-circle text-green-500" style="font-size:9px"></i>Certifié
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire de contact -->
+      <div class="reveal reveal-delay-2">
+        <form id="contact-form" class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+          <h3 class="font-montserrat font-bold text-[#081B33] text-lg mb-6">Envoyer une demande</h3>
+
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label>
+              <input type="text" class="form-input" placeholder="Votre nom complet" required>
+            </div>
+            <div>
+              <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Email *</label>
+              <input type="email" class="form-input" placeholder="votre@email.com" required>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone</label>
+              <input type="tel" class="form-input" placeholder="+243 ...">
+            </div>
+            <div>
+              <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Service souhaité</label>
+              <select class="form-input">
+                <option value="">Choisir un service</option>
+                <option>Billet d'avion</option>
+                <option>Assistance visa</option>
+                <option>Réservation hôtel</option>
+                <option>Séjour organisé</option>
+                <option>Voyage d'affaires</option>
+                <option>Voyage de groupe</option>
+                <option>Assurance voyage</option>
+                <option>Location voiture</option>
+                <option>Transfert aéroport</option>
+                <option>Autre demande</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message *</label>
+            <textarea class="form-input resize-none" rows="5"
+                      placeholder="Décrivez votre projet de voyage, vos dates, destinations..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary w-full text-sm py-4">
+            <i class="fas fa-paper-plane mr-2"></i>Envoyer la demande
+          </button>
+
+          <p class="text-center text-gray-400 text-xs mt-4">
+            <i class="fas fa-lock mr-1"></i>Vos données sont sécurisées et ne seront jamais partagées.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER — Pied de page complet
+============================================================ -->
+<footer style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+      <!-- Colonne 1 : Logo + Description -->
+      <div class="lg:col-span-1">
+        <a href="#accueil" class="inline-block mb-5">
+          <img src="images/affiches/logo.png" alt="ERICK TRAVEL"
+               class="h-14 w-auto object-contain" style="max-width:190px">
+        </a>
+        <p class="text-sm leading-relaxed mb-6" style="color:rgba(255,255,255,0.58)">
+          Votre agence de voyage de confiance à Kinshasa. Nous vous accompagnons dans tous vos déplacements nationaux et internationaux avec professionnalisme.
+        </p>
+        <div class="flex gap-2.5 flex-wrap">
+          <a href="https://wa.me/243895489705" target="_blank" rel="noopener" class="social-btn" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="https://www.tiktok.com/@erickmwamba01" target="_blank" rel="noopener" class="social-btn" title="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com/@ErickTravelOfficial" target="_blank" rel="noopener" class="social-btn" title="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="mailto:mwambatusengu@gmail.com" class="social-btn" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Colonne 2 : Liens rapides -->
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4>
+        <a href="#accueil"      class="footer-link">Accueil</a>
+        <a href="#apropos"      class="footer-link">À propos</a>
+        <a href="#services"     class="footer-link">Nos services</a>
+        <a href="#visa"         class="footer-link">Assistance visa</a>
+        <a href="#destinations" class="footer-link">Destinations</a>
+        <a href="#agences"      class="footer-link">Nos agences</a>
+        <a href="#temoignages"  class="footer-link">Témoignages</a>
+        <a href="#contact"      class="footer-link">Contact</a>
+      </div>
+
+      <!-- Colonne 3 : Services -->
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4>
+        <a href="billets-avion.html"      class="footer-link">Billets d'avion</a>
+        <a href="assistance-visa.html"    class="footer-link">Assistance visa</a>
+        <a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a>
+        <a href="sejours-organises.html"  class="footer-link">Séjours organisés</a>
+        <a href="voyages-affaires.html"   class="footer-link">Voyages d'affaires</a>
+        <a href="assurance-voyage.html"   class="footer-link">Assurance voyage</a>
+        <a href="transfert-aeroport.html" class="footer-link">Transfert aéroport</a>
+        <a href="location-voiture.html"   class="footer-link">Location voiture</a>
+      </div>
+
+      <!-- Colonne 4 : Contact -->
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4>
+        <div class="space-y-4">
+          <div class="flex items-start gap-3">
+            <i class="fas fa-envelope mt-1 flex-shrink-0 text-xs" style="color:#F5C542"></i>
+            <a href="mailto:mwambatusengu@gmail.com"
+               class="text-sm leading-snug hover:text-[#F5C542] transition-colors"
+               style="color:rgba(255,255,255,0.58)">
+              mwambatusengu@gmail.com
+            </a>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fab fa-whatsapp mt-1 flex-shrink-0 text-sm" style="color:#25D366"></i>
+            <a href="https://wa.me/243895489705" target="_blank" rel="noopener"
+               class="text-sm hover:text-[#F5C542] transition-colors"
+               style="color:rgba(255,255,255,0.58)">
+              +243 895 489 705
+            </a>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fab fa-tiktok mt-1 flex-shrink-0 text-xs" style="color:rgba(255,255,255,0.58)"></i>
+            <a href="https://www.tiktok.com/@erickmwamba01" target="_blank" rel="noopener"
+               class="text-sm hover:text-[#F5C542] transition-colors"
+               style="color:rgba(255,255,255,0.58)">
+              @erickmwamba01
+            </a>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fab fa-youtube mt-1 flex-shrink-0 text-sm" style="color:#FF0000"></i>
+            <a href="https://www.youtube.com/@ErickTravelOfficial" target="_blank" rel="noopener"
+               class="text-sm hover:text-[#F5C542] transition-colors"
+               style="color:rgba(255,255,255,0.58)">
+              Erick Travel Official
+            </a>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fas fa-id-badge mt-1 flex-shrink-0 text-xs" style="color:#F5C542"></i>
+            <span class="text-sm leading-snug" style="color:rgba(255,255,255,0.45)">
+              Id. 01-93-N02747C<br>RCCM 15-A-29335
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Ligne séparatrice -->
+    <hr class="footer-divider mb-7">
+
+    <!-- Copyright + Signature -->
+    <div class="text-center">
+      <p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">
+        &copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés. | Congo Kinshasa &amp; Congo Brazzaville
+      </p>
+      <p class="designer-credit">
+        Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     WHATSAPP FLOATING BUTTON
+============================================================ -->
+<a href="https://wa.me/243895489705?text=Bonjour%20ERICK%20TRAVEL%2C%20je%20souhaite%20des%20informations."
+   target="_blank" rel="noopener"
+   class="whatsapp-fab"
+   title="Contacter sur WhatsApp">
+  <i class="fab fa-whatsapp text-white text-2xl"></i>
+</a>
+
+
+<!-- Scripts -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

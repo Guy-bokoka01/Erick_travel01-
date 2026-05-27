@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Séjours organisés par ERICK TRAVEL. Voyages complets : billet, hôtel, activités, transfert et accompagnement personnalisé.">
+  <title>Séjours Organisés — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.88) 0%,rgba(8,27,51,0.70) 60%,rgba(8,27,51,0.85) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-umbrella-beach mr-2"></i>Séjours Organisés</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Vivez des séjours organisés<br><span class="gradient-text">sans stress.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL prépare votre voyage complet : billet, hôtel, activités, transfert et accompagnement personnalisé.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-sejour" class="btn-primary text-base px-8 py-4"><i class="fas fa-sun mr-2"></i>Organiser mon séjour</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20organiser%20un%20s%C3%A9jour." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CE QUE COMPREND UN SÉJOUR -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Tout inclus</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Ce que comprend votre séjour</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-plane text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Billet d'avion</h3><p class="text-gray-500 text-xs">Recherche et réservation du meilleur vol disponible.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-hotel text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Réservation hôtel</h3><p class="text-gray-500 text-xs">Hébergement adapté à votre budget et destination.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-passport text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assistance visa</h3><p class="text-gray-500 text-xs">Préparation du dossier visa si nécessaire.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-shuttle-van text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Transfert aéroport</h3><p class="text-gray-500 text-xs">Prise en charge à l'arrivée et au départ.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-map-marked-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Activités touristiques</h3><p class="text-gray-500 text-xs">Organisation d'excursions et d'activités sur place.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-route text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Circuit ou excursion</h3><p class="text-gray-500 text-xs">Programme de visites guidées et circuits touristiques.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-shield-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assurance voyage</h3><p class="text-gray-500 text-xs">Protection complète pendant toute la durée du séjour.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-headset text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assistance sur place</h3><p class="text-gray-500 text-xs">Support disponible avant, pendant et après le séjour.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES DE SÉJOURS -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Pour tous les goûts</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Types de Séjours</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-umbrella-beach text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Vacances</h3><p class="text-gray-500 text-xs leading-relaxed">Pour se détendre, découvrir une nouvelle destination et profiter d'un voyage bien planifié.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-users text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Familial</h3><p class="text-gray-500 text-xs leading-relaxed">Organisation adaptée aux parents, enfants et groupes familiaux avec activités pour tous.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-heart text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Romantique</h3><p class="text-gray-500 text-xs leading-relaxed">Pour lune de miel, anniversaire, surprise ou moment spécial en couple.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-briefcase text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Business</h3><p class="text-gray-500 text-xs leading-relaxed">Pour missions, conférences, réunions et voyages professionnels organisés.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-pray text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Religieux</h3><p class="text-gray-500 text-xs leading-relaxed">Pour églises, pèlerinages, groupes spirituels et voyages religieux organisés.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-camera text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Séjour Touristique</h3><p class="text-gray-500 text-xs leading-relaxed">Pour visites guidées, excursions, découvertes culturelles et loisirs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Destinations phares</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Destinations Recommandées</h2><div class="divider-gold"></div></div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="destination-card reveal reveal-delay-1" style="aspect-ratio:3/2"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=400&fit=crop&auto=format" alt="Dubaï" loading="lazy"><div class="destination-overlay"></div><div class="destination-content"><span class="text-xs font-semibold uppercase" style="color:#F5C542">Dubaï</span><h3 class="font-montserrat font-black text-white text-lg my-1">Séjour luxe</h3><a href="#demande-sejour" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander ce séjour</a></div></div>
+      <div class="destination-card reveal reveal-delay-2" style="aspect-ratio:3/2"><img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&h=400&fit=crop&auto=format" alt="Istanbul" loading="lazy"><div class="destination-overlay"></div><div class="destination-content"><span class="text-xs font-semibold uppercase" style="color:#F5C542">Istanbul</span><h3 class="font-montserrat font-black text-white text-lg my-1">Séjour culturel</h3><a href="#demande-sejour" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander ce séjour</a></div></div>
+      <div class="destination-card reveal reveal-delay-3" style="aspect-ratio:3/2"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop&auto=format" alt="Paris" loading="lazy"><div class="destination-overlay"></div><div class="destination-content"><span class="text-xs font-semibold uppercase" style="color:#F5C542">Paris</span><h3 class="font-montserrat font-black text-white text-lg my-1">Séjour romantique</h3><a href="#demande-sejour" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander ce séjour</a></div></div>
+      <div class="destination-card reveal reveal-delay-4" style="aspect-ratio:3/2"><img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=600&h=400&fit=crop&auto=format" alt="Maroc" loading="lazy"><div class="destination-overlay"></div><div class="destination-content"><span class="text-xs font-semibold uppercase" style="color:#F5C542">Maroc</span><h3 class="font-montserrat font-black text-white text-lg my-1">Séjour exotique</h3><a href="#demande-sejour" class="destination-btn btn-primary text-xs py-1.5 px-3 inline-flex mt-1">Demander ce séjour</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos offres</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Packages Séjours</h2><div class="divider-gold"></div></div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="pack-card reveal reveal-delay-1"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Essentiel</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Essentiel</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Billet d'avion</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Hôtel confortable</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Assistance de base</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Budget accessible</li></ul><a href="#demande-sejour" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card pack-featured reveal reveal-delay-2"><p class="text-xs font-semibold uppercase tracking-wide mb-3" style="color:#F5C542">Recommandé</p><h3 class="font-montserrat font-black text-white text-xl mb-2">Pack Confort</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Billet + hôtel + transfert</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Conseils voyage</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Assistance visa si nécessaire</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Suivi personnalisé</li></ul><a href="#demande-sejour" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card reveal reveal-delay-3"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Premium</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Premium</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Billet + hôtel + transfert + activités</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Accompagnement personnalisé</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Assistance VIP complète</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Expérience haut de gamme</li></ul><a href="#demande-sejour" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE DEMANDE -->
+<section id="demande-sejour" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Planifiez votre séjour</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez un séjour organisé</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Destination souhaitée</label><select class="form-input"><option value="">Choisir</option><option>Dubaï</option><option>Istanbul</option><option>Paris</option><option>Zanzibar</option><option>Maroc</option><option>Égypte</option><option>Afrique du Sud</option><option>Autre</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de séjour</label><select class="form-input"><option>Vacances</option><option>Séjour familial</option><option>Séjour romantique</option><option>Voyage d'affaires</option><option>Voyage de groupe</option><option>Séjour religieux</option><option>Séjour touristique</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de départ</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de retour</label><input type="date" class="form-input"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nombre de voyageurs</label><select class="form-input"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Budget approximatif</label><select class="form-input"><option value="">Flexible</option><option>Moins de 1000$</option><option>1000-3000$</option><option>3000-5000$</option><option>5000$+</option></select></div>
+        </div>
+        <div class="mb-5"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Services souhaités</label>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <label class="flex items-center gap-2 text-xs text-gray-600 cursor-pointer"><input type="checkbox" class="rounded"> Billet d'avion</label>
+            <label class="flex items-center gap-2 text-xs text-gray-600 cursor-pointer"><input type="checkbox" class="rounded"> Hôtel</label>
+            <label class="flex items-center gap-2 text-xs text-gray-600 cursor-pointer"><input type="checkbox" class="rounded"> Visa</label>
+            <label class="flex items-center gap-2 text-xs text-gray-600 cursor-pointer"><input type="checkbox" class="rounded"> Transfert</label>
+          </div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message / précisions</label><textarea class="form-input resize-none" rows="4" placeholder="Décrivez vos attentes, activités souhaitées, besoins spéciaux..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Demander un séjour organisé</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Étape par étape</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Comment nous organisons votre séjour</h2><div class="divider-gold"></div></div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1"><div class="timeline-number">1</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Compréhension du besoin</h4><p class="text-gray-500 text-xs leading-relaxed">Nous écoutons votre projet, vos attentes, votre budget et vos dates de voyage.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-2"><div class="timeline-number">2</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Proposition de destination et budget</h4><p class="text-gray-500 text-xs leading-relaxed">Nous proposons les meilleures options de destination, hôtel et activités selon votre budget.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-3"><div class="timeline-number">3</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Réservation des services</h4><p class="text-gray-500 text-xs leading-relaxed">Après validation, nous réservons le billet, l'hôtel, le transfert et les activités.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-4"><div class="timeline-number">4</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Préparation des documents</h4><p class="text-gray-500 text-xs leading-relaxed">Nous préparons tous les documents nécessaires : visa, billet, réservations, assurance.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-5"><div class="timeline-number">5</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Suivi jusqu'au retour</h4><p class="text-gray-500 text-xs leading-relaxed">Nous restons disponibles avant, pendant et après votre séjour pour toute assistance.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Séjours Organisés</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Qu'est-ce qu'un séjour organisé ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Un séjour organisé est un voyage planifié de A à Z par ERICK TRAVEL. Cela comprend le billet d'avion, l'hébergement, les transferts, les activités et l'assistance complète pendant tout le voyage.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Peut-on choisir sa destination ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. Vous choisissez votre destination ou nous vous conseillons selon votre budget, vos envies et la période du voyage. Toutes les destinations internationales sont possibles.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">Le billet d'avion est-il inclus dans le séjour ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Cela dépend du package choisi. Le Pack Confort et le Pack Premium incluent le billet. Le Pack Essentiel peut être adapté selon votre situation. Nous vous proposons toujours une solution transparente.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on organiser un séjour selon son budget ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous adaptons chaque séjour à votre budget. Que vous ayez un budget limité ou confortable, nous trouvons la meilleure option pour vous offrir un voyage agréable et mémorable.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">ERICK TRAVEL accompagne-t-il pendant le séjour ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Notre équipe reste disponible par WhatsApp pendant toute la durée du séjour. En cas d'imprévu (vol annulé, problème d'hôtel, urgence), nous intervenons rapidement pour trouver une solution.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="sejours-organises.html" class="footer-link">Séjours organisés</a><a href="voyages-affaires.html" class="footer-link">Voyages d'affaires</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20organiser%20un%20s%C3%A9jour." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

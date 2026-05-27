@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Assurance voyage avec ERICK TRAVEL. Voyagez en toute sécurité avec une couverture adaptée à votre destination et vos besoins.">
+  <title>Assurance Voyage — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.87) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-shield-alt mr-2"></i>Assurance Voyage</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Voyagez avec sécurité<br><span class="gradient-text">et tranquillité.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL vous aide à protéger votre voyage grâce à des solutions d'assurance adaptées à votre destination et à vos besoins.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-assurance" class="btn-primary text-base px-8 py-4"><i class="fas fa-shield-alt mr-2"></i>Demander une assurance voyage</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20une%20assurance%20voyage." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI UNE ASSURANCE -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Pourquoi s'assurer</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Pourquoi une assurance voyage ?</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-heartbeat text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assistance médicale</h3><p class="text-gray-500 text-xs">Couverture des frais médicaux à l'étranger.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-ambulance text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Protection accident</h3><p class="text-gray-500 text-xs">Prise en charge en cas d'accident pendant le voyage.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-suitcase text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Perte de bagages</h3><p class="text-gray-500 text-xs">Assistance en cas de perte, vol ou retard de bagages.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-ban text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Annulation vol</h3><p class="text-gray-500 text-xs">Protection en cas d'annulation imprévue du voyage.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-phone-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assistance urgence</h3><p class="text-gray-500 text-xs">Support disponible 24h/24 en cas d'urgence.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-plane-departure text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Rapatriement</h3><p class="text-gray-500 text-xs">Assistance rapatriement médical ou d'urgence.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-lock text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Sécurité séjour</h3><p class="text-gray-500 text-xs">Tranquillité d'esprit pendant tout votre voyage.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-clock text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Assistance 24h/24</h3><p class="text-gray-500 text-xs">Service client disponible en permanence à l'étranger.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES D'ASSURANCES -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Couvertures disponibles</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Types d'Assurances</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-stethoscope text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assurance médicale</h3><p class="text-gray-500 text-xs leading-relaxed">Couverture complète des frais de santé pendant le voyage à l'étranger.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-times-circle text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assurance annulation</h3><p class="text-gray-500 text-xs leading-relaxed">Protection financière en cas d'annulation pour motif légitime.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-luggage-cart text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assurance bagages</h3><p class="text-gray-500 text-xs leading-relaxed">Indemnisation en cas de perte, vol ou détérioration des bagages.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-globe text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assurance complète</h3><p class="text-gray-500 text-xs leading-relaxed">Couverture globale incluant tous les risques du voyage.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-exclamation-triangle text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assistance urgence</h3><p class="text-gray-500 text-xs leading-relaxed">Support rapide en cas de problème urgent pendant le séjour.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-university text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Assurance long séjour</h3><p class="text-gray-500 text-xs leading-relaxed">Pour étudiants, stagiaires et missions de longue durée.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYS EXIGEANT ASSURANCE -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Zones concernées</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Destinations et exigences</h2><div class="divider-gold"></div><p class="text-gray-500 text-sm max-w-2xl mx-auto mt-4">Certains pays et visas exigent obligatoirement une assurance voyage. Nous vous conseillons selon votre destination.</p></div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-1"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">Europe / Schengen</h3></div><p class="text-gray-500 text-xs">Assurance obligatoire avec couverture minimale de 30 000€ pour les visas Schengen.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-red-50 text-[#E4232B] font-semibold">Obligatoire</span></div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-2"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">Canada</h3></div><p class="text-gray-500 text-xs">Fortement recommandée. Les frais médicaux au Canada peuvent être très élevés sans couverture.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-yellow-50 text-yellow-600 font-semibold">Recommandée</span></div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-3"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">USA</h3></div><p class="text-gray-500 text-xs">Assurance médicale fortement conseillée. Les soins aux USA sans assurance peuvent atteindre des milliers de dollars.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-yellow-50 text-yellow-600 font-semibold">Fortement conseillée</span></div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-4"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">Dubaï</h3></div><p class="text-gray-500 text-xs">Recommandée pour couvrir les frais médicaux et en cas d'annulation de vol.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-green-50 text-green-600 font-semibold">Conseillée</span></div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-5"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">Turquie</h3></div><p class="text-gray-500 text-xs">Assurance médicale recommandée pour couvrir les risques pendant le séjour.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-green-50 text-green-600 font-semibold">Recommandée</span></div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 reveal reveal-delay-1"><div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-passport text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm">Afrique du Sud</h3></div><p class="text-gray-500 text-xs">Couverture médicale fortement conseillée pour protéger les voyageurs.</p><span class="inline-block mt-2 text-xs px-2 py-0.5 rounded-full bg-green-50 text-green-600 font-semibold">Conseillée</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="demande-assurance" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Demande d'assurance</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez votre assurance voyage</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nationalité</label><input type="text" class="form-input" placeholder="Nationalité"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Destination</label><select class="form-input"><option value="">Choisir</option><option>Europe / Schengen</option><option>Canada</option><option>USA</option><option>Turquie</option><option>Dubaï</option><option>Maroc</option><option>Autre</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de départ</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de retour</label><input type="date" class="form-input"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type d'assurance</label><select class="form-input"><option>Assurance médicale</option><option>Assurance annulation</option><option>Assurance bagages</option><option>Assurance complète</option><option>Assistance urgence</option><option>Long séjour</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nombre de voyageurs</label><select class="form-input"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message / précisions</label><textarea class="form-input resize-none" rows="3" placeholder="Besoins spécifiques, questions sur la couverture..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Demander une assurance</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Assurance Voyage</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">L'assurance voyage est-elle obligatoire ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Elle est obligatoire pour certains visas (notamment Schengen). Pour d'autres destinations, elle est fortement recommandée pour se protéger en cas d'imprévu médical ou d'annulation.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Que couvre l'assurance voyage ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Selon le type choisi : frais médicaux, hospitalisation, rapatriement, perte de bagages, annulation, retard de vol et assistance urgence. ERICK TRAVEL vous explique précisément ce qui est couvert.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">L'assurance couvre-t-elle les bagages ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, avec l'assurance bagages. Elle couvre la perte, le vol ou la détérioration de vos bagages. Des limites d'indemnisation s'appliquent selon le contrat.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on prendre une assurance pour un groupe ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. Nous gérons les assurances individuelles et collectives pour les groupes. Des tarifs avantageux peuvent être obtenus pour les grandes équipes ou familles.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">L'assurance couvre-t-elle les urgences médicales ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, l'assurance médicale couvre les urgences, hospitalisations et même le rapatriement médical si nécessaire. C'est l'une des couvertures les plus importantes pour voyager sereinement.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="assurance-voyage.html" class="footer-link">Assurance voyage</a><a href="transfert-aeroport.html" class="footer-link">Transfert aéroport</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20une%20assurance%20voyage." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

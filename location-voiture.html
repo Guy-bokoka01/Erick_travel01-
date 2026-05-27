@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Location de voiture avec ERICK TRAVEL. Trouvez le véhicule adapté à votre voyage : économique, berline, SUV, luxe ou avec chauffeur.">
+  <title>Location Voiture — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.87) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-car mr-2"></i>Location Voiture</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Louez votre voiture<br><span class="gradient-text">en toute simplicité.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL vous accompagne pour trouver le véhicule adapté à votre voyage, votre budget et vos déplacements.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-voiture" class="btn-primary text-base px-8 py-4"><i class="fas fa-car mr-2"></i>Louer une voiture</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20louer%20une%20voiture." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES DE VÉHICULES -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Notre flotte</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Types de Véhicules</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+      <div class="gallery-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?w=600&h=450&fit=crop&auto=format" alt="Voiture économique" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Voiture économique<br><span class="text-xs font-normal opacity-80">Budget accessible, déplacements simples</span></div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&h=450&fit=crop&auto=format" alt="Berline" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Berline confort<br><span class="text-xs font-normal opacity-80">Rendez-vous, missions, ville</span></div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&h=450&fit=crop&auto=format" alt="SUV" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">SUV / 4x4<br><span class="text-xs font-normal opacity-80">Routes difficiles, familles, longue distance</span></div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-4">
+        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&h=450&fit=crop&auto=format" alt="Minibus" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Minibus<br><span class="text-xs font-normal opacity-80">Groupes, équipes, familles nombreuses</span></div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-5">
+        <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600&h=450&fit=crop&auto=format" alt="Voiture luxe" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Voiture de luxe<br><span class="text-xs font-normal opacity-80">Événements, VIP, occasions spéciales</span></div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=450&fit=crop&auto=format" alt="Chauffeur" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Avec chauffeur<br><span class="text-xs font-normal opacity-80">Conduite professionnelle, stress zéro</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Ce que nous offrons</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Nos Services Location</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-calendar-day text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Location courte durée</h3><p class="text-gray-500 text-xs">1 jour à quelques jours selon vos besoins.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-calendar-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Location longue durée</h3><p class="text-gray-500 text-xs">Semaines ou mois pour séjours prolongés.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-user-tie text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Location avec chauffeur</h3><p class="text-gray-500 text-xs">Conducteur professionnel pour vos déplacements.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-plane-arrival text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Transfert aéroport</h3><p class="text-gray-500 text-xs">Prise en charge depuis ou vers l'aéroport.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-ring text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Mariage / événement</h3><p class="text-gray-500 text-xs">Véhicules élégants pour occasions spéciales.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-users text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-1">Transport de groupe</h3><p class="text-gray-500 text-xs">Minibus adaptés pour groupes et délégations.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos offres</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Packs Location</h2><div class="divider-gold"></div></div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="pack-card reveal reveal-delay-1"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Économique</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Économique</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Véhicule simple</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Budget accessible</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Idéal pour la ville</li></ul><a href="#demande-voiture" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card pack-featured reveal reveal-delay-2"><p class="text-xs font-semibold uppercase tracking-wide mb-3" style="color:#F5C542">Recommandé</p><h3 class="font-montserrat font-black text-white text-xl mb-2">Pack Confort</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Berline ou SUV</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Confort supérieur</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Option chauffeur possible</li></ul><a href="#demande-voiture" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card reveal reveal-delay-3"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Premium</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Premium</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Voiture de luxe</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Chauffeur privé</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Service VIP prioritaire</li></ul><a href="#demande-voiture" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="demande-voiture" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Formulaire de location</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez votre location</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Ville de prise en charge</label><input type="text" class="form-input" placeholder="Kinshasa, Brazzaville..."></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Lieu de prise en charge</label><select class="form-input"><option>Aéroport</option><option>Hôtel</option><option>Agence ERICK TRAVEL</option><option>Adresse personnalisée</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de prise en charge</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de retour</label><input type="date" class="form-input"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de véhicule</label><select class="form-input"><option>Voiture économique</option><option>Berline</option><option>SUV / 4x4</option><option>Minibus</option><option>Voiture de luxe</option><option>Véhicule avec chauffeur</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Besoin d'un chauffeur ?</label><select class="form-input"><option>Non, je conduis</option><option>Oui, avec chauffeur</option></select></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message / précisions</label><textarea class="form-input resize-none" rows="3" placeholder="Nombre de passagers, itinéraire, besoins spéciaux..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande de location</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Location Voiture</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Peut-on louer une voiture avec chauffeur ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous proposons la location avec chauffeur professionnel. C'est idéal pour les voyageurs qui ne veulent pas conduire dans une ville inconnue ou pour les occasions spéciales.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Peut-on réserver une voiture à l'aéroport ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. Nous organisons la mise à disposition du véhicule directement à l'aéroport à l'heure d'arrivée. Il suffit de nous communiquer votre numéro de vol et l'heure d'arrivée.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">Peut-on louer pour plusieurs jours ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous proposons la location à la journée, à la semaine ou au mois. Nous adaptons la durée selon vos besoins de déplacement.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on louer une voiture pour un groupe ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous disposons de minibus pour les groupes. Nous adaptons le véhicule selon le nombre de passagers et vos bagages.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">Peut-on combiner location voiture + hôtel + billet ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument ! C'est l'un de nos services complets. Nous organisons votre séjour de A à Z : billet d'avion, hôtel, transfert aéroport et location de voiture à destination.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="location-voiture.html" class="footer-link">Location voiture</a><a href="transfert-aeroport.html" class="footer-link">Transfert aéroport</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20louer%20une%20voiture." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

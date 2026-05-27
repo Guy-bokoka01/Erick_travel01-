@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Transfert aéroport avec ERICK TRAVEL. Prise en charge professionnelle entre l'aéroport, l'hôtel et votre destination avec ponctualité et confort.">
+  <title>Transfert Aéroport — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1569629743817-70d8db6c323b?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.87) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-shuttle-van mr-2"></i>Transfert Aéroport</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Votre transfert aéroport,<br><span class="gradient-text">simple et sécurisé.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL organise votre prise en charge entre l'aéroport, l'hôtel, le domicile ou votre lieu de mission avec confort et ponctualité.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-transfert" class="btn-primary text-base px-8 py-4"><i class="fas fa-shuttle-van mr-2"></i>Réserver un transfert</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20transfert%20a%C3%A9roport." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES DE TRANSFERTS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Types de service</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Types de Transferts</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-plane-arrival text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Transfert arrivée</h3><p class="text-gray-500 text-xs leading-relaxed">Prise en charge à l'aéroport jusqu'à l'hôtel ou domicile à votre arrivée.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-plane-departure text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Transfert départ</h3><p class="text-gray-500 text-xs leading-relaxed">Transport depuis l'hôtel, domicile ou bureau vers l'aéroport pour votre départ.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-exchange-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Aller-retour</h3><p class="text-gray-500 text-xs leading-relaxed">Organisation complète du départ et du retour dans un seul package.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-briefcase text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Transfert business</h3><p class="text-gray-500 text-xs leading-relaxed">Service adapté aux professionnels, missions et délégations officielles.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-users text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Transfert groupe</h3><p class="text-gray-500 text-xs leading-relaxed">Minibus ou véhicule adapté aux familles, équipes et groupes de voyageurs.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-crown text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-sm mb-2">Transfert VIP</h3><p class="text-gray-500 text-xs leading-relaxed">Véhicule confortable, accueil personnalisé et service premium à l'aéroport.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVANTAGES -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos avantages</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Pourquoi choisir notre transfert ?</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="feature-item reveal reveal-delay-1"><div class="feature-icon-wrap"><i class="fas fa-clock text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Ponctualité</h4><p class="text-gray-500 text-xs">Nous surveillons les horaires de vol pour être à l'heure.</p></div></div>
+      <div class="feature-item reveal reveal-delay-2"><div class="feature-icon-wrap"><i class="fas fa-shield-alt text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Sécurité</h4><p class="text-gray-500 text-xs">Chauffeurs professionnels et véhicules en bon état.</p></div></div>
+      <div class="feature-item reveal reveal-delay-3"><div class="feature-icon-wrap"><i class="fas fa-couch text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Confort</h4><p class="text-gray-500 text-xs">Véhicules propres et confortables pour votre trajet.</p></div></div>
+      <div class="feature-item reveal reveal-delay-4"><div class="feature-icon-wrap"><i class="fas fa-comments text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Coordination WhatsApp</h4><p class="text-gray-500 text-xs">Communication en temps réel pour le suivi du transfert.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos offres</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Packs Transfert</h2><div class="divider-gold"></div></div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="pack-card reveal reveal-delay-1"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">Standard</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack Standard</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Voiture simple</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Transfert direct</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Budget accessible</li></ul><a href="#demande-transfert" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card pack-featured reveal reveal-delay-2"><p class="text-xs font-semibold uppercase tracking-wide mb-3" style="color:#F5C542">Recommandé</p><h3 class="font-montserrat font-black text-white text-xl mb-2">Pack Confort</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Berline ou SUV</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Chauffeur professionnel</li><li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Assistance WhatsApp</li></ul><a href="#demande-transfert" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+      <div class="pack-card reveal reveal-delay-3"><p class="text-xs font-semibold uppercase tracking-wide mb-3 text-[#E4232B]">VIP</p><h3 class="font-montserrat font-black text-[#081B33] text-xl mb-2">Pack VIP / Groupe</h3><div class="pack-price mb-4">Sur devis</div><ul class="space-y-2 mb-6"><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Véhicule premium ou minibus</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Accueil personnalisé</li><li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Service prioritaire</li></ul><a href="#demande-transfert" class="btn-primary w-full justify-center text-sm inline-flex">Choisir ce pack</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="demande-transfert" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Réservation transfert</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez votre transfert</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de transfert</label><select class="form-input"><option>Aéroport → Hôtel</option><option>Hôtel → Aéroport</option><option>Aéroport → Domicile</option><option>Domicile → Aéroport</option><option>Aller-retour</option><option>Aéroport → Lieu de mission</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Aéroport concerné</label><input type="text" class="form-input" placeholder="Ex: Ndjili, Brazzaville..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date d'arrivée / départ</label><input type="date" class="form-input"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Heure d'arrivée / départ</label><input type="time" class="form-input"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Numéro de vol (si dispo)</label><input type="text" class="form-input" placeholder="Ex: ET500, QR143..."></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de véhicule</label><select class="form-input"><option>Voiture économique</option><option>Berline confort</option><option>SUV</option><option>Minibus</option><option>Véhicule VIP</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nombre de passagers</label><select class="form-input"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Accueil personnalisé ?</label><select class="form-input"><option>Non</option><option>Oui, pancarte nominative</option></select></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Adresse de destination + précisions</label><textarea class="form-input resize-none" rows="3" placeholder="Adresse précise, besoins spéciaux, nombre de bagages..."></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande de transfert</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Étapes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Comment ça se passe ?</h2><div class="divider-gold"></div></div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1"><div class="timeline-number">1</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Envoyez votre demande</h4><p class="text-gray-500 text-xs">Remplissez le formulaire ou contactez-nous par WhatsApp avec vos informations de vol.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-2"><div class="timeline-number">2</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Confirmation des informations</h4><p class="text-gray-500 text-xs">Nous confirmeons l'heure, le lieu et les détails du transfert avec vous.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-3"><div class="timeline-number">3</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Proposition du véhicule</h4><p class="text-gray-500 text-xs">Nous proposons le véhicule adapté selon le nombre de passagers et de bagages.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-4"><div class="timeline-number">4</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Confirmation du transfert</h4><p class="text-gray-500 text-xs">Confirmation finale avec les détails du chauffeur et du véhicule.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-5"><div class="timeline-number">5</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Prise en charge ponctuelle</h4><p class="text-gray-500 text-xs">Le chauffeur est à l'heure prévue pour vous accueillir et vous conduire à destination.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Transfert Aéroport</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Peut-on réserver un transfert à l'avance ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, et c'est fortement recommandé. Réservez au moins 24 à 48 heures à l'avance pour garantir la disponibilité du véhicule à l'heure souhaitée.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Que faire si mon vol est en retard ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Nous suivons les horaires de vol en temps réel. En cas de retard, notre chauffeur adapte l'heure de prise en charge automatiquement. Communiquez-nous votre numéro de vol pour un suivi optimal.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">Peut-on réserver pour un groupe ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous proposons des minibus pour les groupes. Indiquez le nombre de passagers et de bagages pour que nous puissions proposer le véhicule adapté.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on demander un accueil personnalisé ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, nous pouvons organiser un accueil avec pancarte nominative à l'aéroport. Précisez votre demande lors de la réservation.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">Peut-on combiner transfert + hôtel + billet ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument ! ERICK TRAVEL organise des packages complets incluant billet d'avion, hôtel et transfert aéroport. Contactez-nous pour un devis personnalisé.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="location-voiture.html" class="footer-link">Location voiture</a><a href="transfert-aeroport.html" class="footer-link">Transfert aéroport</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20transfert%20a%C3%A9roport." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

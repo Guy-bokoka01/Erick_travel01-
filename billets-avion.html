@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Réservez vos billets d'avion au meilleur prix avec ERICK TRAVEL. Emirates, Qatar Airways, Turkish Airlines, Air France et plus. Kinshasa, RDC.">
+  <title>Billets d'Avion — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { 'night': '#081B33', 'red-et': '#E4232B', 'gold': '#F5C542', 'light-gray': '#F5F7FA' },
+        fontFamily: { 'poppins': ['Poppins','sans-serif'], 'montserrat': ['Montserrat','sans-serif'] }
+      }}
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="index.html" class="flex-shrink-0">
+        <img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px">
+      </a>
+      <div class="hidden lg:flex items-center space-x-7">
+        <a href="index.html"           class="nav-link">Accueil</a>
+        <a href="index.html#apropos"   class="nav-link">À propos</a>
+        <a href="index.html#services"  class="nav-link">Services</a>
+        <a href="index.html#visa"      class="nav-link">Visa</a>
+        <a href="index.html#agences"   class="nav-link">Agences</a>
+        <a href="index.html#contact"   class="nav-link">Contact</a>
+      </div>
+      <div class="hidden lg:block">
+        <a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a>
+      </div>
+      <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)">
+        <i id="menu-icon-open" class="fas fa-bars text-lg"></i>
+        <i id="menu-icon-close" class="fas fa-times text-lg hidden"></i>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden">
+    <div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html"          class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a>
+      <a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a>
+      <a href="index.html#contact"  class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Contact</a>
+      <div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver</a></div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.85) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1">
+      <span class="page-breadcrumb"><i class="fas fa-plane mr-2"></i>Billets d'avion</span>
+    </div>
+    <div class="hero-anim-2">
+      <h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">
+        Réservez vos billets d'avion<br><span class="gradient-text">au meilleur prix.</span>
+      </h1>
+    </div>
+    <div class="hero-anim-3">
+      <p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">
+        Voyagez avec élégance et confiance grâce à ERICK TRAVEL vers les plus grandes destinations internationales.
+      </p>
+    </div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#reservation" class="btn-primary text-base px-8 py-4"><i class="fas fa-ticket-alt mr-2"></i>Réserver maintenant</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20billet%20d%27avion." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+    <div class="mt-16 flex flex-col items-center gap-2">
+      <div class="hero-scroll-indicator" style="color:rgba(255,255,255,0.4)"><i class="fas fa-chevron-down text-lg"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION FORM -->
+<section id="reservation" class="py-24" style="background:linear-gradient(135deg,#081B33 0%,#0d2a4a 100%)">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal">
+      <span class="page-breadcrumb">Formulaire de réservation</span>
+      <h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Demandez votre billet d'avion</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Ville de départ</label>
+            <select class="form-input">
+              <option value="">Choisir la ville</option>
+              <option>Kinshasa</option><option>Brazzaville</option><option>Tunis</option><option>Autre</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Destination</label>
+            <select class="form-input">
+              <option value="">Choisir la destination</option>
+              <option>Paris</option><option>Dubaï</option><option>Istanbul</option><option>Canada</option>
+              <option>Maroc</option><option>Afrique du Sud</option><option>Autre</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de départ</label>
+            <input type="date" class="form-input">
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date de retour</label>
+            <input type="date" class="form-input">
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-5 mb-5">
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Adultes</label>
+            <select class="form-input"><option>1</option><option>2</option><option>3</option><option>4+</option></select>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Enfants</label>
+            <select class="form-input"><option>0</option><option>1</option><option>2</option><option>3+</option></select>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Bébés</label>
+            <select class="form-input"><option>0</option><option>1</option><option>2</option></select>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-5 mb-5">
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de voyage</label>
+            <select class="form-input"><option>Aller-retour</option><option>Aller simple</option></select>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Classe</label>
+            <select class="form-input"><option>Économique</option><option>Business</option><option>Première classe</option></select>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Bagages</label>
+            <select class="form-input"><option>Cabine seulement</option><option>Cabine + soute</option><option>Aucun</option></select>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet</label>
+            <input type="text" class="form-input" placeholder="Votre nom complet" required>
+          </div>
+          <div>
+            <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label>
+            <input type="tel" class="form-input" placeholder="+243 ...">
+          </div>
+        </div>
+        <div class="mb-6">
+          <label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Précisions supplémentaires</label>
+          <textarea class="form-input resize-none" rows="3" placeholder="Escales, compagnie préférée, besoins spéciaux..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande de billet</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- NOS SERVICES BILLETS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Ce que nous faisons</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Nos Services Billets</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="icon-card reveal reveal-delay-1">
+        <div class="icon-card-icon"><i class="fas fa-search text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Recherche des meilleurs vols</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Nous comparons plusieurs compagnies pour trouver le vol idéal selon votre date et destination.</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-2">
+        <div class="icon-card-icon"><i class="fas fa-chart-bar text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Comparaison des prix</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Analyse des tarifs pour vous obtenir le meilleur rapport qualité-prix disponible.</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-3">
+        <div class="icon-card-icon"><i class="fas fa-ticket-alt text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Réservation rapide</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Émission du billet en toute sécurité avec confirmation rapide.</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-4">
+        <div class="icon-card-icon"><i class="fas fa-edit text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Assistance modification</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Gestion des changements de date, d'itinéraire ou d'annulation si nécessaire.</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-5">
+        <div class="icon-card-icon"><i class="fas fa-comments text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Conseils personnalisés</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Meilleures périodes, escales, bagages, documents requis et conseils sécurité.</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-1">
+        <div class="icon-card-icon"><i class="fas fa-suitcase text-xl text-[#E4232B]"></i></div>
+        <h3 class="font-montserrat font-bold text-[#081B33] text-sm mb-2">Assistance bagages</h3>
+        <p class="text-gray-500 text-xs leading-relaxed">Information sur les franchises bagage, tarifs et options selon la compagnie.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPAGNIES PARTENAIRES -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <span class="section-badge">Nos partenaires</span>
+      <h2 class="font-montserrat font-black text-3xl text-[#081B33] mt-3 mb-3">Compagnies Aériennes</h2>
+      <div class="divider-gold"></div>
+      <p class="text-gray-500 text-sm max-w-xl mx-auto mt-4">Nous travaillons avec les plus grandes compagnies pour vous offrir le meilleur choix de vols.</p>
+    </div>
+    <div class="partner-wrap reveal">
+      <div class="partner-track">
+        <!-- First set -->
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Emirates</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Qatar Airways</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Turkish Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Air France</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Ethiopian Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Kenya Airways</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Brussels Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Royal Air Maroc</span></div>
+        <!-- Duplicate for seamless loop -->
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Emirates</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Qatar Airways</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Turkish Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Air France</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Ethiopian Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Kenya Airways</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Brussels Airlines</span></div>
+        <div class="partner-item"><i class="fas fa-plane text-[#E4232B] text-lg"></i><span class="font-montserrat font-bold text-[#081B33] text-sm">Royal Air Maroc</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Explorez le monde</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Destinations populaires</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <div class="destination-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=450&fit=crop&auto=format" alt="Dubaï" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Émirats Arabes Unis</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Dubaï</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+      <div class="destination-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&h=450&fit=crop&auto=format" alt="Istanbul" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Turquie</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Istanbul</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+      <div class="destination-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=450&fit=crop&auto=format" alt="Paris" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">France</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Paris</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+      <div class="destination-card reveal reveal-delay-4">
+        <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=600&h=450&fit=crop&auto=format" alt="Maroc" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Maroc</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Casablanca</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+      <div class="destination-card reveal reveal-delay-5">
+        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=600&h=450&fit=crop&auto=format" alt="Afrique du Sud" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Afrique du Sud</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Cape Town</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+      <div class="destination-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?w=600&h=450&fit=crop&auto=format" alt="Canada" loading="lazy">
+        <div class="destination-overlay"></div>
+        <div class="destination-content">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color:#F5C542">Canada</span>
+          <h3 class="font-montserrat font-black text-white text-2xl my-1">Montréal</h3>
+          <a href="#reservation" class="destination-btn btn-primary text-xs py-2 px-4 inline-flex mt-1">Demander un billet</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES DE VOYAGE -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Confort à bord</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Classes de Voyage</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="pack-card reveal reveal-delay-1">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center" style="background:rgba(228,35,43,0.08)"><i class="fas fa-chair text-[#E4232B] text-xl"></i></div>
+          <div><p class="font-montserrat font-black text-[#081B33] text-lg">Classe Économique</p></div>
+        </div>
+        <ul class="space-y-2 mb-5">
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Tarif accessible</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Siège standard confortable</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Bagage inclus selon compagnie</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Repas à bord</li>
+        </ul>
+        <a href="#reservation" class="btn-primary w-full justify-center text-sm inline-flex">Réserver Économique</a>
+      </div>
+      <div class="pack-card pack-featured reveal reveal-delay-2">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center" style="background:rgba(245,197,66,0.15)"><i class="fas fa-briefcase text-[#F5C542] text-xl"></i></div>
+          <div><p class="font-montserrat font-black text-white text-lg">Classe Business</p><p class="text-xs" style="color:#F5C542">Recommandé</p></div>
+        </div>
+        <ul class="space-y-2 mb-5">
+          <li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Siège inclinable / lit plat</li>
+          <li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Accès salon VIP</li>
+          <li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Bagages supplémentaires</li>
+          <li class="flex items-center gap-2 text-sm" style="color:rgba(255,255,255,0.85)"><i class="fas fa-check text-[#F5C542] text-xs"></i>Repas gastronomique</li>
+        </ul>
+        <a href="#reservation" class="btn-primary w-full justify-center text-sm inline-flex">Réserver Business</a>
+      </div>
+      <div class="pack-card reveal reveal-delay-3">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 rounded-xl flex items-center justify-center" style="background:rgba(245,197,66,0.1)"><i class="fas fa-crown text-[#F5C542] text-xl"></i></div>
+          <div><p class="font-montserrat font-black text-[#081B33] text-lg">Première Classe</p></div>
+        </div>
+        <ul class="space-y-2 mb-5">
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Suite privée à bord</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Service personnalisé</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Transfert limousine</li>
+          <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-green-500 text-xs"></i>Confort absolu</li>
+        </ul>
+        <a href="#reservation" class="btn-primary w-full justify-center text-sm inline-flex">Réserver Première</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="py-20 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <h2 class="font-montserrat font-black text-3xl text-[#081B33] mb-3">Votre voyage commence ici</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="gallery-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1569629743817-70d8db6c323b?w=600&h=450&fit=crop&auto=format" alt="Aéroport" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Terminal international</div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=450&fit=crop&auto=format" alt="Avion" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Embarquement VIP</div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-3">
+        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&h=450&fit=crop&auto=format" alt="Vue aérienne" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Vol au-dessus des nuages</div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-4">
+        <img src="https://images.unsplash.com/photo-1526772662668-7c7e2a6d3b4e?w=600&h=450&fit=crop&auto=format" alt="Aéroport" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Porte d'embarquement</div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-5">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&h=450&fit=crop&auto=format" alt="Hublot avion" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Vue depuis le hublot</div>
+      </div>
+      <div class="gallery-card reveal reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1583396681483-3b7e8e9ea35c?w=600&h=450&fit=crop&auto=format" alt="Intérieur avion" loading="lazy">
+        <div class="gallery-card-overlay"></div>
+        <div class="gallery-card-label">Cabine moderne</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Comment ça marche</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Processus de réservation</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1">
+        <div class="timeline-number">1</div>
+        <div class="timeline-content">
+          <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Envoyez votre demande</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Remplissez le formulaire ou contactez-nous sur WhatsApp avec vos dates, destination et nombre de passagers.</p>
+        </div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-2">
+        <div class="timeline-number">2</div>
+        <div class="timeline-content">
+          <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Analyse et recherche</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Notre équipe recherche les meilleures options de vol disponibles selon votre budget et vos préférences.</p>
+        </div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-3">
+        <div class="timeline-number">3</div>
+        <div class="timeline-content">
+          <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Proposition personnalisée</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Nous vous présentons les meilleures options avec les prix, horaires et compagnies disponibles.</p>
+        </div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-4">
+        <div class="timeline-number">4</div>
+        <div class="timeline-content">
+          <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Confirmation et paiement</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Vous confirmez votre choix, effectuez le paiement et nous procédons à l'émission du billet.</p>
+        </div>
+      </div>
+      <div class="timeline-step reveal reveal-delay-5">
+        <div class="timeline-number">5</div>
+        <div class="timeline-content">
+          <h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Réception du billet</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Vous recevez votre billet électronique avec toutes les informations nécessaires pour votre voyage.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge">Questions fréquentes</span>
+      <h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Billets d'avion</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question">Peut-on modifier un billet après réservation ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, dans la plupart des cas. Des frais de modification peuvent s'appliquer selon la compagnie et le type de billet. Notre équipe vous accompagne pour toute modification nécessaire.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <button class="faq-question">Les bagages sont-ils inclus dans le billet ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Cela dépend de la compagnie et du tarif choisi. Certains billets incluent les bagages en soute, d'autres non. Nous vous informons précisément lors de la réservation.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-3">
+        <button class="faq-question">Peut-on annuler un billet d'avion ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">L'annulation est possible selon les conditions tarifaires du billet. Les billets flexibles permettent une annulation avec remboursement, d'autres sont non remboursables.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-4">
+        <button class="faq-question">Quels documents faut-il pour voyager ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Un passeport valide est indispensable. Selon la destination, un visa peut être requis. ERICK TRAVEL vous informe sur tous les documents nécessaires avant votre départ.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-5">
+        <button class="faq-question">Combien de temps à l'avance faut-il réserver ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Idéalement 4 à 8 semaines à l'avance pour obtenir les meilleurs tarifs. Pour certaines destinations très demandées, il est conseillé de réserver encore plus tôt.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question">Proposez-vous des billets pour enfants et bébés ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, nous gérons les réservations pour toute la famille. Les enfants (2-11 ans) bénéficient souvent de tarifs réduits et les bébés (moins de 2 ans) voyagent généralement à un tarif spécial.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <button class="faq-question">ERICK TRAVEL peut-il organiser des vols pour groupes ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Absolument ! Nous gérons des réservations de groupe avec coordination de tous les billets. Des tarifs négociés peuvent être obtenus selon la taille du groupe et la compagnie.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a>
+        <p class="text-sm leading-relaxed mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p>
+        <div class="flex gap-2.5 flex-wrap">
+          <a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.youtube.com/@ErickTravelOfficial" target="_blank" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4>
+        <a href="index.html"           class="footer-link">Accueil</a>
+        <a href="index.html#apropos"   class="footer-link">À propos</a>
+        <a href="index.html#services"  class="footer-link">Nos services</a>
+        <a href="index.html#agences"   class="footer-link">Nos agences</a>
+        <a href="index.html#contact"   class="footer-link">Contact</a>
+      </div>
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4>
+        <a href="billets-avion.html"      class="footer-link">Billets d'avion</a>
+        <a href="assistance-visa.html"    class="footer-link">Assistance visa</a>
+        <a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a>
+        <a href="sejours-organises.html"  class="footer-link">Séjours organisés</a>
+        <a href="voyages-affaires.html"   class="footer-link">Voyages d'affaires</a>
+        <a href="assurance-voyage.html"   class="footer-link">Assurance voyage</a>
+        <a href="transfert-aeroport.html" class="footer-link">Transfert aéroport</a>
+      </div>
+      <div>
+        <h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4>
+        <div class="space-y-3">
+          <div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div>
+          <div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div>
+          <div class="flex items-start gap-3"><i class="fab fa-tiktok mt-1 text-xs flex-shrink-0" style="color:rgba(255,255,255,0.58)"></i><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">@erickmwamba01</a></div>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider mb-7">
+    <div class="text-center">
+      <p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p>
+      <p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a href="https://wa.me/243895489705?text=Bonjour%20ERICK%20TRAVEL%2C%20je%20souhaite%20r%C3%A9server%20un%20billet%20d%27avion." target="_blank" class="whatsapp-fab" title="Réserver sur WhatsApp">
+  <i class="fab fa-whatsapp text-white text-2xl"></i>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

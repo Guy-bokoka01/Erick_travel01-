@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Assistance après-vente ERICK TRAVEL. Nous vous accompagnons avant, pendant et après votre voyage pour résoudre tout problème ou besoin d'assistance.">
+  <title>Assistance Après-Vente — ERICK TRAVEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{'night':'#081B33','red-et':'#E4232B','gold':'#F5C542','light-gray':'#F5F7FA'},fontFamily:{'poppins':['Poppins','sans-serif'],'montserrat':['Montserrat','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="font-poppins text-night bg-white">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-20">
+    <a href="index.html" class="flex-shrink-0"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:180px"></a>
+    <div class="hidden lg:flex items-center space-x-7"><a href="index.html" class="nav-link">Accueil</a><a href="index.html#apropos" class="nav-link">À propos</a><a href="index.html#services" class="nav-link">Services</a><a href="index.html#visa" class="nav-link">Visa</a><a href="index.html#agences" class="nav-link">Agences</a><a href="index.html#contact" class="nav-link">Contact</a></div>
+    <div class="hidden lg:block"><a href="index.html#contact" class="btn-primary text-sm"><i class="fas fa-paper-plane mr-2"></i>Réserver maintenant</a></div>
+    <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-white" style="background:rgba(255,255,255,0.12)"><i id="menu-icon-open" class="fas fa-bars text-lg"></i><i id="menu-icon-close" class="fas fa-times text-lg hidden"></i></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden lg:hidden"><div class="max-w-7xl mx-auto px-4 pt-2 pb-4 space-y-1"><a href="index.html" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Accueil</a><a href="index.html#services" class="block px-4 py-3 rounded-lg text-white text-sm hover:bg-white hover:bg-opacity-10 transition">Services</a><div class="pt-2"><a href="index.html#contact" class="btn-primary w-full justify-center text-sm">Réserver</a></div></div></div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="hero-cinema absolute inset-0" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1920&h=1080&fit=crop&auto=format');background-size:cover;background-position:center"></div>
+  <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(8,27,51,0.90) 0%,rgba(8,27,51,0.72) 60%,rgba(8,27,51,0.87) 100%)"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-28">
+    <div class="hero-anim-1"><span class="page-breadcrumb"><i class="fas fa-headset mr-2"></i>Assistance Après-Vente</span></div>
+    <div class="hero-anim-2"><h1 class="font-montserrat font-black text-white leading-tight mb-6" style="font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.15">Une assistance même<br><span class="gradient-text">après votre réservation.</span></h1></div>
+    <div class="hero-anim-3"><p class="text-white text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="opacity:0.84">ERICK TRAVEL reste à vos côtés avant, pendant et après votre voyage pour vous accompagner en cas de besoin.</p></div>
+    <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#demande-assistance" class="btn-primary text-base px-8 py-4"><i class="fas fa-headset mr-2"></i>Demander une assistance</a>
+      <a href="https://wa.me/243895489705?text=Bonjour%2C%20j%27ai%20besoin%20d%27une%20assistance." target="_blank" class="btn-outline text-base px-8 py-4"><i class="fab fa-whatsapp mr-2"></i>Contacter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES D'ASSISTANCE -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Nos interventions</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Types d'Assistance</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-edit text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Modification</h3><p class="text-gray-500 text-xs">Changement de date, itinéraire ou service.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-times-circle text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Annulation</h3><p class="text-gray-500 text-xs">Gestion des annulations et remboursements.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-clock text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Retard de vol</h3><p class="text-gray-500 text-xs">Assistance en cas de retard ou perturbation.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-comment-alt text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Réclamation</h3><p class="text-gray-500 text-xs">Traitement des réclamations clients.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-exclamation-triangle text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Urgence</h3><p class="text-gray-500 text-xs">Intervention rapide en situation urgente.</p></div>
+      <div class="icon-card reveal reveal-delay-1"><div class="icon-card-icon"><i class="fas fa-check-circle text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Confirmation</h3><p class="text-gray-500 text-xs">Vérification et confirmation de réservation.</p></div>
+      <div class="icon-card reveal reveal-delay-2"><div class="icon-card-icon"><i class="fas fa-suitcase text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Bagages</h3><p class="text-gray-500 text-xs">Assistance perte, vol ou retard de bagages.</p></div>
+      <div class="icon-card reveal reveal-delay-3"><div class="icon-card-icon"><i class="fas fa-hotel text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Problème hôtel</h3><p class="text-gray-500 text-xs">Résolution des problèmes à l'hébergement.</p></div>
+      <div class="icon-card reveal reveal-delay-4"><div class="icon-card-icon"><i class="fas fa-passport text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Support visa</h3><p class="text-gray-500 text-xs">Assistance sur les questions de visa.</p></div>
+      <div class="icon-card reveal reveal-delay-5"><div class="icon-card-icon"><i class="fas fa-star text-xl text-[#E4232B]"></i></div><h3 class="font-montserrat font-bold text-xs mb-1">Suivi client</h3><p class="text-gray-500 text-xs">Suivi personnalisé après le voyage.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLÈMES COURANTS -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Situations courantes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Nous intervenons pour vous</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-1 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-plane-slash text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Vol retardé</h3></div><p class="text-gray-500 text-xs leading-relaxed">Nous intervenons pour vous orienter en cas de retard important et organiser une alternative si nécessaire.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-2 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-ban text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Vol annulé</h3></div><p class="text-gray-500 text-xs leading-relaxed">Assistance pour replanifier le voyage ou gérer le remboursement selon les conditions de la compagnie.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-3 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-calendar-times text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Modification urgente</h3></div><p class="text-gray-500 text-xs leading-relaxed">Gestion rapide des changements de programme, date ou destination selon les contraintes.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-4 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-suitcase-rolling text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Bagage perdu</h3></div><p class="text-gray-500 text-xs leading-relaxed">Nous vous aidons à déposer la réclamation auprès de la compagnie aérienne et à suivre votre dossier.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-5 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-hotel text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Problème d'hôtel</h3></div><p class="text-gray-500 text-xs leading-relaxed">Assistance pour résoudre tout litige avec l'hôtel ou trouver une alternative rapidement.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-1 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-door-closed text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Problème de check-in</h3></div><p class="text-gray-500 text-xs leading-relaxed">Intervention rapide en cas de problème lors de l'enregistrement à l'hôtel ou à l'aéroport.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-2 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-first-aid text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Urgence sur place</h3></div><p class="text-gray-500 text-xs leading-relaxed">Orientation et assistance rapide en cas d'urgence pendant le voyage à l'étranger.</p></div>
+      <div class="bg-[#F5F7FA] rounded-2xl p-5 border border-gray-100 reveal reveal-delay-3 transition-all hover:shadow-md hover:-translate-y-1"><div class="flex items-center gap-3 mb-3"><i class="fas fa-question-circle text-[#E4232B] text-xl"></i><h3 class="font-montserrat font-bold text-sm">Infos manquantes</h3></div><p class="text-gray-500 text-xs leading-relaxed">Transmission de toute information ou document manquant pour votre voyage.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT ERICK TRAVEL -->
+<section class="py-24" style="background:#081B33">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="page-breadcrumb">Notre engagement</span><h2 class="font-montserrat font-black text-4xl text-white mt-3 mb-3">ERICK TRAVEL avec vous à chaque étape</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="dark-card reveal reveal-delay-1 text-center"><i class="fas fa-calendar-check text-3xl mb-3" style="color:#F5C542"></i><h3 class="font-montserrat font-bold text-white text-sm mb-2">Avant le voyage</h3><p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.65)">Préparation complète, documents, conseils et confirmation de réservation.</p></div>
+      <div class="dark-card reveal reveal-delay-2 text-center"><i class="fas fa-plane text-3xl mb-3" style="color:#F5C542"></i><h3 class="font-montserrat font-bold text-white text-sm mb-2">Pendant le voyage</h3><p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.65)">Disponible par WhatsApp pour toute urgence ou question pendant le séjour.</p></div>
+      <div class="dark-card reveal reveal-delay-3 text-center"><i class="fas fa-home text-3xl mb-3" style="color:#F5C542"></i><h3 class="font-montserrat font-bold text-white text-sm mb-2">Après le retour</h3><p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.65)">Traitement des réclamations, suivi des dossiers et retour d'expérience.</p></div>
+      <div class="dark-card reveal reveal-delay-4 text-center"><i class="fas fa-heart text-3xl mb-3" style="color:#F5C542"></i><h3 class="font-montserrat font-bold text-white text-sm mb-2">Suivi personnalisé</h3><p class="text-sm leading-relaxed" style="color:rgba(255,255,255,0.65)">Chaque client est traité avec attention, sérieux et professionnalisme.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSUS -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Comment ça marche</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Notre processus d'assistance</h2><div class="divider-gold"></div></div>
+    <div class="timeline-grid">
+      <div class="timeline-step reveal reveal-delay-1"><div class="timeline-number">1</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Le client nous contacte</h4><p class="text-gray-500 text-xs leading-relaxed">Par formulaire, WhatsApp ou téléphone, le client décrit son problème ou sa demande d'assistance.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-2"><div class="timeline-number">2</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Analyse du problème</h4><p class="text-gray-500 text-xs leading-relaxed">Notre équipe analyse rapidement la situation et identifie la meilleure solution disponible.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-3"><div class="timeline-number">3</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Vérification de la réservation</h4><p class="text-gray-500 text-xs leading-relaxed">Nous vérifions les détails de la réservation concernée pour intervenir efficacement.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-4"><div class="timeline-number">4</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Proposition de solution</h4><p class="text-gray-500 text-xs leading-relaxed">Nous proposons une ou plusieurs solutions adaptées à la situation du client.</p></div></div>
+      <div class="timeline-step reveal reveal-delay-5"><div class="timeline-number">5</div><div class="timeline-content"><h4 class="font-montserrat font-bold text-[#081B33] text-sm mb-1">Suivi jusqu'à résolution</h4><p class="text-gray-500 text-xs leading-relaxed">Nous assurons le suivi complet jusqu'à ce que le problème soit entièrement résolu.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="demande-assistance" class="py-24" style="background:linear-gradient(135deg,#081B33,#0d2a4a)">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 reveal"><span class="page-breadcrumb">Formulaire d'assistance</span><h2 class="font-montserrat font-black text-3xl md:text-4xl text-white mt-3 mb-3">Décrivez votre demande d'assistance</h2><div class="divider-gold"></div></div>
+    <div class="glass-form reveal">
+      <form data-feedback>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Nom complet *</label><input type="text" class="form-input" placeholder="Votre nom complet" required></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Téléphone / WhatsApp</label><input type="tel" class="form-input" placeholder="+243 ..."></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Email</label><input type="email" class="form-input" placeholder="votre@email.com"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">N° de réservation (si dispo)</label><input type="text" class="form-input" placeholder="Référence réservation"></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Service concerné</label><select class="form-input"><option value="">Choisir</option><option>Billet d'avion</option><option>Visa</option><option>Hôtel</option><option>Séjour organisé</option><option>Voyage d'affaires</option><option>Assurance voyage</option><option>Location voiture</option><option>Transfert aéroport</option></select></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Type de demande</label><select class="form-input"><option>Modification</option><option>Annulation</option><option>Retard de vol</option><option>Réclamation</option><option>Information</option><option>Assistance urgente</option><option>Confirmation</option><option>Problème bagages</option><option>Problème hôtel</option></select></div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Destination concernée</label><input type="text" class="form-input" placeholder="Pays / ville"></div>
+          <div><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Date du voyage</label><input type="date" class="form-input"></div>
+        </div>
+        <div class="mb-6"><label class="block text-[#081B33] font-semibold text-xs mb-2 uppercase tracking-wide">Message détaillé *</label><textarea class="form-input resize-none" rows="5" placeholder="Décrivez précisément votre problème ou votre demande d'assistance..." required></textarea></div>
+        <button type="submit" class="btn-primary w-full py-4 text-sm"><i class="fas fa-paper-plane mr-2"></i>Envoyer ma demande d'assistance</button>
+        <p class="text-center text-gray-400 text-xs mt-3"><i class="fas fa-bolt mr-1 text-[#F5C542]"></i>Notre équipe vous répond dans les plus brefs délais, priorité aux urgences.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- AVANTAGES SAV -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Notre valeur ajoutée</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">Avantages de notre service après-vente</h2><div class="divider-gold"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="feature-item reveal reveal-delay-1"><div class="feature-icon-wrap"><i class="fas fa-bolt text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Réponse rapide</h4><p class="text-gray-500 text-xs">Traitement prioritaire des demandes urgentes.</p></div></div>
+      <div class="feature-item reveal reveal-delay-2"><div class="feature-icon-wrap"><i class="fas fa-heart text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Accompagnement humain</h4><p class="text-gray-500 text-xs">Une équipe attentive et professionnelle à votre écoute.</p></div></div>
+      <div class="feature-item reveal reveal-delay-3"><div class="feature-icon-wrap"><i class="fas fa-folder-open text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Suivi personnalisé</h4><p class="text-gray-500 text-xs">Chaque dossier est suivi de bout en bout.</p></div></div>
+      <div class="feature-item reveal reveal-delay-4"><div class="feature-icon-wrap"><i class="fas fa-star text-[#E4232B] text-xl"></i></div><div><h4 class="font-montserrat font-bold text-sm mb-1">Meilleure expérience</h4><p class="text-gray-500 text-xs">Satisfaction client au cœur de notre mission.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-[#F5F7FA]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal"><span class="section-badge">Questions fréquentes</span><h2 class="font-montserrat font-black text-4xl text-[#081B33] mt-3 mb-3">FAQ Assistance Après-Vente</h2><div class="divider-gold"></div></div>
+    <div class="space-y-3">
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Peut-on modifier une réservation après paiement ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, dans la plupart des cas. Des frais peuvent s'appliquer selon le service et les conditions du prestataire. Notre équipe examine chaque cas et vous propose la meilleure solution.</div></div></div>
+      <div class="faq-item reveal reveal-delay-2"><button class="faq-question">Que faire en cas de retard de vol ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Contactez-nous immédiatement sur WhatsApp. Nous vous guidons sur vos droits, les compensations possibles et les alternatives si votre connexion est compromise.</div></div></div>
+      <div class="faq-item reveal reveal-delay-3"><button class="faq-question">ERICK TRAVEL aide-t-il après le paiement ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolument. Notre service ne s'arrête pas à la réservation. Nous sommes présents avant, pendant et après votre voyage pour tout besoin ou problème éventuel.</div></div></div>
+      <div class="faq-item reveal reveal-delay-4"><button class="faq-question">Peut-on contacter l'agence pendant le voyage ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Oui, notre équipe est joignable par WhatsApp (+243 895 489 705) pendant toute la durée de votre voyage. En cas d'urgence, nous répondons en priorité.</div></div></div>
+      <div class="faq-item reveal reveal-delay-5"><button class="faq-question">Que faire en cas de problème avec l'hôtel ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Contactez-nous immédiatement. Nous intervenons auprès de l'hôtel pour résoudre le problème ou trouver une alternative d'hébergement dans les meilleurs délais.</div></div></div>
+      <div class="faq-item reveal reveal-delay-1"><button class="faq-question">Comment suivre ma demande d'assistance ?<span class="faq-icon"><i class="fas fa-chevron-down"></i></span></button><div class="faq-answer"><div class="faq-answer-inner">Via WhatsApp, nous vous tenons informé en temps réel de l'avancement de votre dossier. Vous recevez des mises à jour régulières jusqu'à la résolution complète.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#081B33"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"><div><a href="index.html" class="inline-block mb-5"><img src="images/affiches/logo.png" alt="ERICK TRAVEL" class="h-14 w-auto object-contain" style="max-width:190px"></a><p class="text-sm mb-6" style="color:rgba(255,255,255,0.58)">Votre agence de voyage de confiance à Kinshasa.</p><div class="flex gap-2.5 flex-wrap"><a href="https://wa.me/243895489705" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a><a href="mailto:mwambatusengu@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a></div></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Liens rapides</h4><a href="index.html" class="footer-link">Accueil</a><a href="index.html#apropos" class="footer-link">À propos</a><a href="index.html#services" class="footer-link">Services</a><a href="index.html#contact" class="footer-link">Contact</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Nos services</h4><a href="billets-avion.html" class="footer-link">Billets d'avion</a><a href="assistance-visa.html" class="footer-link">Assistance visa</a><a href="reservation-hotels.html" class="footer-link">Réservation hôtels</a><a href="sejours-organises.html" class="footer-link">Séjours organisés</a><a href="voyages-affaires.html" class="footer-link">Voyages d'affaires</a><a href="assistance-apres-vente.html" class="footer-link">Assistance après-vente</a></div><div><h4 class="font-montserrat font-bold text-white text-sm mb-5 uppercase tracking-wide">Contact</h4><div class="space-y-3"><div class="flex items-start gap-3"><i class="fas fa-envelope mt-1 text-xs flex-shrink-0" style="color:#F5C542"></i><a href="mailto:mwambatusengu@gmail.com" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">mwambatusengu@gmail.com</a></div><div class="flex items-start gap-3"><i class="fab fa-whatsapp mt-1 text-sm flex-shrink-0" style="color:#25D366"></i><a href="https://wa.me/243895489705" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">+243 895 489 705</a></div><div class="flex items-start gap-3"><i class="fab fa-tiktok mt-1 text-xs flex-shrink-0" style="color:rgba(255,255,255,0.58)"></i><a href="https://www.tiktok.com/@erickmwamba01" target="_blank" class="text-sm hover:text-[#F5C542] transition" style="color:rgba(255,255,255,0.58)">@erickmwamba01</a></div></div></div></div><hr class="footer-divider mb-7"><div class="text-center"><p class="text-sm mb-2" style="color:rgba(255,255,255,0.38)">&copy; 2026 ERICK TRAVEL &mdash; Tous droits réservés.</p><p class="designer-credit">Designed &amp; Developed by <span class="designer-name font-semibold">Guy Bokoka</span></p></div></div></footer>
+<a href="https://wa.me/243895489705?text=Bonjour%2C%20j%27ai%20besoin%20d%27une%20assistance." target="_blank" class="whatsapp-fab"><i class="fab fa-whatsapp text-white text-2xl"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
