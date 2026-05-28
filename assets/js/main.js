@@ -102,64 +102,114 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   /* ================================================
-     5. TIKTOK VIDEOS — Génération dynamique
-     ➜ Remplacez chaque "VIDEO_ID_X" par l'ID numérique
-       de la vidéo TikTok (le nombre à la fin de l'URL)
-       Exemple : https://www.tiktok.com/@user/video/7123456789012345678
-                 → ID = 7123456789012345678
+     5. TIKTOK VIDEOS — Galerie Premium (Preview + Modal)
+     Les 10 vidéos de @erickmwamba01 s'ouvrent en modal.
+     Aucun script TikTok ne charge avant un clic utilisateur.
   ================================================ */
   const tiktokVideos = [
-    { id: "VIDEO_ID_1",  title: "Voyage réussi avec ERICK TRAVEL" },
-    { id: "VIDEO_ID_2",  title: "Assistance visa réussie" },
-    { id: "VIDEO_ID_3",  title: "Séjour organisé avec succès" },
-    { id: "VIDEO_ID_4",  title: "Voyage d'affaires parfait" },
-    { id: "VIDEO_ID_5",  title: "Billet réservé en un clin d'œil" },
-    { id: "VIDEO_ID_6",  title: "Destination rêvée atteinte" },
-    { id: "VIDEO_ID_7",  title: "Visa obtenu grâce à ERICK TRAVEL" },
-    { id: "VIDEO_ID_8",  title: "Famille heureuse en voyage" },
-    { id: "VIDEO_ID_9",  title: "Expérience 5 étoiles" },
-    { id: "VIDEO_ID_10", title: "Merci ERICK TRAVEL !" }
+    { id: "7421835086464650501", title: "Réponse client — voyage réussi avec ERICK TRAVEL" },
+    { id: "7351501656405576966", title: "Témoignage de voyage — @erickmwamba01" },
+    { id: "7641153558292860181", title: "Expérience client ERICK TRAVEL" },
+    { id: "7606684759502146836", title: "Voyage depuis Kinshasa — ERICK TRAVEL" },
+    { id: "7603068454505139476", title: "Client satisfait — séjour organisé" },
+    { id: "7589186899072273720", title: "Voyage organisé par ERICK TRAVEL" },
+    { id: "7571930395218824460", title: "Voyage réussi — témoignage authentique" },
+    { id: "7564758474870000907", title: "Expérience de voyage premium" },
+    { id: "7551798376497450251", title: "Séjour organisé — client heureux" },
+    { id: "7545887095466757381", title: "Voyage de rêve avec ERICK TRAVEL" }
   ];
 
   const tiktokGrid = document.getElementById('tiktok-grid');
 
   if (tiktokGrid) {
     tiktokVideos.forEach((video, index) => {
-      const isPlaceholder = video.id.startsWith('VIDEO_ID_');
       const delay = (index % 3) + 1;
       const card  = document.createElement('div');
       card.className = `tiktok-card reveal reveal-delay-${delay}`;
 
-      if (isPlaceholder) {
-        card.innerHTML = `
-          <div class="tiktok-placeholder">
-            <i class="fab fa-tiktok" style="font-size:3rem;color:#F5C542;margin-bottom:1rem"></i>
-            <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;margin-bottom:0.4rem;font-family:Poppins,sans-serif">
-              Vidéo ${index + 1}
-            </p>
-            <p style="color:rgba(255,255,255,0.35);font-size:0.76rem;font-style:italic;font-family:Poppins,sans-serif;line-height:1.6">
-              Remplacer <code style="color:#F5C542;font-size:0.7rem">VIDEO_ID_${index + 1}</code><br>
-              par l'ID numérique TikTok dans main.js
-            </p>
+      card.innerHTML = `
+        <div class="tiktok-preview-wrap" role="button" tabindex="0"
+             aria-label="Voir le témoignage : ${video.title}">
+          <div class="tiktok-preview-bg">
+            <span class="tiktok-preview-num">${String(index + 1).padStart(2, '0')}</span>
+            <div class="tiktok-play-ring">
+              <i class="fab fa-tiktok"></i>
+            </div>
+            <div class="tiktok-hover-overlay">
+              <span class="tiktok-play-label">
+                <i class="fas fa-play"></i>&nbsp;Lire ce témoignage
+              </span>
+            </div>
           </div>
-          <div class="tiktok-card-title">${video.title}</div>`;
-      } else {
-        card.innerHTML = `
-          <iframe
-            src="https://www.tiktok.com/embed/v2/${video.id}"
-            allow="encrypted-media"
-            allowfullscreen
-            loading="lazy">
-          </iframe>
-          <div class="tiktok-card-title">${video.title}</div>`;
-      }
+          <div class="tiktok-card-title">${video.title}</div>
+        </div>`;
+
+      // Clic souris
+      const wrap = card.querySelector('.tiktok-preview-wrap');
+      wrap.addEventListener('click', () => openTikTokModal(video.id, video.title));
+      // Accessibilité clavier
+      wrap.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openTikTokModal(video.id, video.title);
+        }
+      });
 
       tiktokGrid.appendChild(card);
     });
 
-    // Observer les nouvelles cartes générées
     observeRevealElements(tiktokGrid);
   }
+
+  /* ---- MODAL : ouvrir une vidéo TikTok ---- */
+  function openTikTokModal(videoId, title) {
+    const modal   = document.getElementById('tiktok-modal');
+    const titleEl = document.getElementById('tiktok-modal-title');
+    const body    = document.getElementById('tiktok-modal-body');
+    if (!modal || !body) return;
+
+    if (titleEl) titleEl.textContent = title;
+
+    // Injecter le blockquote officiel TikTok
+    body.innerHTML = `
+      <blockquote class="tiktok-embed"
+        cite="https://www.tiktok.com/@erickmwamba01/video/${videoId}"
+        data-video-id="${videoId}">
+        <section></section>
+      </blockquote>`;
+
+    // Supprimer le script précédent puis recharger pour traiter le nouveau blockquote
+    const prev = document.querySelector('script[data-tiktok-embed]');
+    if (prev) prev.remove();
+    const s = document.createElement('script');
+    s.async = true;
+    s.src   = 'https://www.tiktok.com/embed.js';
+    s.setAttribute('data-tiktok-embed', '1');
+    document.body.appendChild(s);
+
+    modal.classList.add('tiktok-modal--open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  /* ---- MODAL : fermer ---- */
+  function closeTikTokModal() {
+    const modal = document.getElementById('tiktok-modal');
+    const body  = document.getElementById('tiktok-modal-body');
+    if (!modal) return;
+    modal.classList.remove('tiktok-modal--open');
+    document.body.style.overflow = '';
+    // Détruire l'embed après la transition pour arrêter la vidéo
+    setTimeout(() => { if (body) body.innerHTML = ''; }, 320);
+  }
+
+  // Fermer via overlay, bouton × et touche Escape
+  const _mOverlay = document.getElementById('tiktok-modal-overlay');
+  const _mClose   = document.getElementById('tiktok-modal-close');
+  if (_mOverlay) _mOverlay.addEventListener('click', closeTikTokModal);
+  if (_mClose)   _mClose.addEventListener('click', closeTikTokModal);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeTikTokModal();
+  });
 
 
   /* ================================================

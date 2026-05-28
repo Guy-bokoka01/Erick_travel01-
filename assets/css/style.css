@@ -383,7 +383,7 @@ body {
   border-left-color: var(--gold);
 }
 
-/* ---- TIKTOK CARDS ---- */
+/* ---- TIKTOK CARDS (Galerie Preview) ---- */
 .tiktok-card {
   background: white;
   border-radius: 20px;
@@ -393,33 +393,242 @@ body {
   transition: all 0.4s ease;
 }
 .tiktok-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 24px 56px rgba(8,27,51,0.2);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(8,27,51,0.2);
   border-color: var(--gold);
 }
-.tiktok-card iframe {
-  width: 100%;
-  min-height: 560px;
+
+/* Zone cliquable de la carte preview */
+.tiktok-preview-wrap {
+  cursor: pointer;
   display: block;
-  border: none;
+  text-decoration: none;
+  outline: none;
 }
-.tiktok-placeholder {
-  background: linear-gradient(145deg, #0d2a4a 0%, var(--night) 100%);
+.tiktok-preview-wrap:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+/* Fond de la preview */
+.tiktok-preview-bg {
+  background: linear-gradient(145deg, #081B33 0%, #0d2a4a 55%, #081B33 100%);
+  height: 320px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 400px;
-  padding: 2.5rem 1.5rem;
-  text-align: center;
 }
+/* Reflet subtil doré centré */
+.tiktok-preview-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 40%, rgba(245,197,66,0.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+/* Numéro de la vidéo en filigrane */
+.tiktok-preview-num {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  color: rgba(255,255,255,0.1);
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Cercle doré avec icône TikTok */
+.tiktok-play-ring {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), #f9a825);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 28px rgba(245,197,66,0.45), 0 0 0 12px rgba(245,197,66,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+.tiktok-play-ring i {
+  font-size: 1.9rem;
+  color: var(--night);
+}
+.tiktok-preview-wrap:hover .tiktok-play-ring {
+  transform: scale(1.12);
+  box-shadow: 0 12px 36px rgba(245,197,66,0.6), 0 0 0 18px rgba(245,197,66,0.1);
+}
+
+/* Overlay rouge au survol */
+.tiktok-hover-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(228,35,43,0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 20px 20px 0 0;
+}
+.tiktok-preview-wrap:hover .tiktok-hover-overlay,
+.tiktok-preview-wrap:focus-visible .tiktok-hover-overlay { opacity: 1; }
+
+.tiktok-play-label {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  letter-spacing: 0.02em;
+}
+
+/* Titre sous la preview */
 .tiktok-card-title {
-  padding: 1.1rem 1.25rem;
+  padding: 0.9rem 1.1rem;
   border-top: 1px solid rgba(8,27,51,0.07);
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.8rem;
   color: var(--night);
   font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+}
+
+/* ---- TIKTOK VIDEO MODAL ---- */
+.tiktok-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.tiktok-modal--open {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+.tiktok-modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8,27,51,0.92);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  cursor: pointer;
+}
+
+.tiktok-modal-inner {
+  position: relative;
+  z-index: 1;
+  background: white;
+  border-radius: 20px;
+  max-width: 420px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.55), 0 0 0 1px rgba(245,197,66,0.25);
+  display: flex;
+  flex-direction: column;
+  /* Entrance animation */
+  transform: scale(0.94) translateY(12px);
+  transition: transform 0.3s ease;
+}
+.tiktok-modal--open .tiktok-modal-inner {
+  transform: scale(1) translateY(0);
+}
+
+/* Scrollbar modale */
+.tiktok-modal-inner::-webkit-scrollbar { width: 4px; }
+.tiktok-modal-inner::-webkit-scrollbar-track { background: transparent; }
+.tiktok-modal-inner::-webkit-scrollbar-thumb { background: var(--red-et); border-radius: 2px; }
+
+/* Bouton fermer × */
+.tiktok-modal-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(8,27,51,0.08);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: var(--night);
+  transition: background 0.2s, color 0.2s;
+  z-index: 2;
+  line-height: 1;
+  padding: 0;
+}
+.tiktok-modal-close:hover {
+  background: var(--red-et);
+  color: white;
+}
+
+/* Titre dans la modale */
+.tiktok-modal-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--night);
+  padding: 1rem 1.25rem 0.5rem;
+  padding-right: 3rem;
+  margin: 0;
+  line-height: 1.5;
+  border-bottom: 1px solid rgba(8,27,51,0.06);
+}
+
+/* Corps de la modale (blockquote TikTok) */
+.tiktok-modal-body {
+  flex: 1;
+}
+.tiktok-modal-body blockquote.tiktok-embed {
+  max-width: 100% !important;
+  min-width: unset !important;
+  margin: 0 !important;
+  border: none !important;
+}
+
+/* Lien vers le profil TikTok */
+.tiktok-modal-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.85rem 1.25rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--night);
+  text-decoration: none;
+  border-top: 1px solid rgba(8,27,51,0.06);
+  transition: color 0.2s;
+}
+.tiktok-modal-link:hover { color: var(--red-et); }
+
+/* ---- RESPONSIVE MODAL ---- */
+@media (max-width: 480px) {
+  .tiktok-preview-bg { height: 260px; }
+  .tiktok-play-ring  { width: 68px; height: 68px; }
+  .tiktok-play-ring i { font-size: 1.6rem; }
+  .tiktok-modal-inner { border-radius: 16px; }
 }
 
 /* ---- AFFICHE CARDS ---- */
